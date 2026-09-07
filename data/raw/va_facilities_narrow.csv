@@ -1,0 +1,949 @@
+id,name,classification,lat,long,city,state
+vha_402,Togus VA Medical Center,VA Medical Center (VAMC),44.28015112,-69.70422198,Augusta,ME
+vha_402GA,Presque Isle VA Clinic,Primary Care CBOC,46.69351674,-68.01218022,Presque Isle,ME
+vha_402GB,Calais VA Clinic,Primary Care CBOC,45.18945455,-67.28073026,Calais,ME
+vha_402GE,Lewiston VA Clinic,Multi-Specialty CBOC,44.07025478,-70.19023411,Lewiston,ME
+vha_402HB,Bangor VA Clinic,Multi-Specialty CBOC,44.81340143,-68.74112085,Bangor,ME
+vha_402HC,Portland VA Clinic,Multi-Specialty CBOC,43.64398058,-70.26936354,Portland,ME
+vha_405,White River Junction VA Medical Center,VA Medical Center (VAMC),43.64790103,-72.34237298,White River Junction,VT
+vha_405GA,Bennington VA Clinic,Primary Care CBOC,42.88040153,-73.19706542,Bennington,VT
+vha_405GC,Brattleboro VA Clinic,Primary Care CBOC,42.83032368,-72.56765629,Brattleboro,VT
+vha_405HA,Burlington Lakeside VA Clinic,Multi-Specialty CBOC,44.46153,-73.21752,Burlington,VT
+vha_405HC,Littleton VA Clinic,Multi-Specialty CBOC,44.2990238,-71.76870552,Littleton,NH
+vha_405HE,Keene VA Clinic,Primary Care CBOC,42.91532514,-72.24983736,Keene,NH
+vha_405HF,Rutland VA Clinic,Primary Care CBOC,43.60711681,-72.98562437,Rutland,VT
+vha_436,Fort Harrison VA Medical Center,VA Medical Center (VAMC),46.61764177,-112.10185031,Fort Harrison,MT
+vha_436GB,Great Falls VA Clinic,Multi-Specialty CBOC,47.49046166,-111.25737168,Great Falls,MT
+vha_436GC,David J. Thatcher VA Clinic,Multi-Specialty CBOC,46.9087426,-114.05860706,Missoula,MT
+vha_436GD,Travis W. Atkins Department of Veterans Affairs Clinic,Multi-Specialty CBOC,45.67909751,-111.02036382,Bozeman,MT
+vha_436GF,Kalispell VA Clinic,Multi-Specialty CBOC,48.24038017,-114.34108232,Kalispell,MT
+vha_436GO,Charlie Dowd VA Clinic,Primary Care CBOC,45.96202922,-112.47622669,Butte,MT
+vha_437,Fargo VA Medical Center,VA Medical Center (VAMC),46.906092,-96.775038,Fargo,ND
+vha_437GB,Bismarck VA Clinic,Primary Care CBOC,46.835343,-100.776357,Bismarck,ND
+vha_437GD,Minot VA Clinic,Primary Care CBOC,48.1991793,-101.2961778,Minot,ND
+vha_437GE,Bemidji VA Clinic,Primary Care CBOC,47.50505751,-94.896333,Bemidji,MN
+vha_437GI,Grand Forks VA Clinic,Primary Care CBOC,47.89595788,-97.04772945,Grand Forks,ND
+vha_437GJ,Dickinson VA Clinic,Primary Care CBOC,46.89458586,-102.83498089,Dickinson,ND
+vha_437GK,Jamestown VA Clinic,Primary Care CBOC,46.88806539,-98.74955431,Jamestown,ND
+vha_437QA,North Fargo VA Clinic,Primary Care CBOC,46.877562,-96.792354,Fargo,ND
+vha_438,Royal C. Johnson Veterans' Memorial Hospital,VA Medical Center (VAMC),43.531236,-96.757623,Sioux Falls,SD
+vha_438GA,Spirit Lake VA Clinic,Multi-Specialty CBOC,43.422528,-95.118839,Spirit Lake,IA
+vha_438GC,Sioux City VA Clinic,Multi-Specialty CBOC,42.50511713,-96.50015849,Dakota Dunes,SD
+vha_438GD,Aberdeen VA Clinic,Primary Care CBOC,45.45519877,-98.44104793,Aberdeen,SD
+vha_438GF,Watertown VA Clinic,Multi-Specialty CBOC,44.89483836,-97.08619365,Watertown,SD
+vha_442,Cheyenne VA Medical Center,VA Medical Center (VAMC),41.148027,-104.7862575,Cheyenne,WY
+vha_442GC,Fort Collins VA Clinic,Primary Care CBOC,40.553874,-105.087951,Fort Collins,CO
+vha_442GE,Northern Colorado VA Clinic,Multi-Specialty CBOC,40.44221848,-104.99592547,Loveland,CO
+vha_459,Spark M. Matsunaga Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),21.36125048,-157.88887764,Honolulu,HI
+vha_459GA,Maui VA Clinic,Multi-Specialty CBOC,20.88709675,-156.46340901,Kahului,HI
+vha_459GB,Hilo VA Clinic,Primary Care CBOC,19.71301886,-155.07827448,Hilo,HI
+vha_459GC,Kailua-Kona VA Clinic,Primary Care CBOC,19.68745386,-156.0155161,Kailua-Kona,HI
+vha_459GD,Lihue VA Clinic,Primary Care CBOC,21.97028419,-159.38272854,Lihue,HI
+vha_459GE,Guam VA Clinic,Primary Care CBOC,13.47187435,144.7403903,Agana Heights,GU
+vha_459GF,Faleomavaega Eni Fa'aua'a Hunkin VA Clinic,Multi-Specialty CBOC,-14.32821,-170.718615,Pago Pago,AS
+vha_459GG,Daniel Kahikina Akaka VA Clinic,Multi-Specialty CBOC,21.33157801,-158.04358328,Kapolei,HI
+vha_459GH,Saipan VA Clinic,Primary Care CBOC,15.216794,145.729385,Saipan,MP
+vha_459GI,Guam 2 VA Clinic,Primary Care CBOC,13.57214716,144.84826191,Dededo,GU
+vha_459QC,Windward VA Clinic,Multi-Specialty CBOC,21.41867631,-157.80223026,Kaneohe,HI
+vha_460,Wilmington VA Medical Center,VA Medical Center (VAMC),39.73865046,-75.60654475,Wilmington,DE
+vha_460GA,Sussex County VA Clinic,Primary Care CBOC,38.69901093,-75.40354285,Georgetown,DE
+vha_460GC,Kent County VA Clinic,Multi-Specialty CBOC,39.153636,-75.503592,Dover,DE
+vha_460GD,Cape May County VA Clinic,Multi-Specialty CBOC,39.01282241,-74.87759402,Rio Grande,NJ
+vha_460HE,Atlantic County VA Clinic,Primary Care CBOC,39.34734728,-74.57944489,Linwood,NJ
+vha_460HG,Cumberland County VA Clinic,Multi-Specialty CBOC,39.48663051,-75.03609075,Vineland,NJ
+vha_463,Colonel Mary Louise Rasmuson Campus of the Alaska VA Healthcare System,VA Medical Center (VAMC),61.23134107,-149.74442494,Anchorage,AK
+vha_463A5,Anchorage Midtown VA Medical Center,VA Medical Center (VAMC),61.1935578,-149.88659664,Anchorage,AK
+vha_463GA,Fairbanks VA Clinic,Primary Care CBOC,64.84722884,-147.78341672,Fairbanks,AK
+vha_463GB,Soldotna VA Clinic,Primary Care CBOC,60.49317164,-151.08223134,Soldotna,AK
+vha_463GC,Mat-Su VA Clinic,Multi-Specialty CBOC,61.58997377,-149.35985117,Wasilla,AK
+vha_463GE,Juneau VA Clinic,Primary Care CBOC,58.30170195,-134.42073896,Juneau,AK
+vha_501,Raymond G. Murphy Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),35.051742,-106.583526,Albuquerque,NM
+vha_501GA,Artesia VA Clinic,Primary Care CBOC,32.84265046,-104.42747153,Artesia,NM
+vha_501GB,Farmington VA Clinic,Primary Care CBOC,36.76235599,-108.14840578,Farmington,NM
+vha_501GJ,Durango VA Clinic,Primary Care CBOC,37.28403,-107.8730595,Durango,CO
+vha_501GK,Santa Fe VA Clinic,Multi-Specialty CBOC,35.61439556,-106.02472755,Sante Fe,NM
+vha_501GM,Northwest Metro VA Clinic,Multi-Specialty CBOC,35.227386,-106.661304,Rio Rancho,NM
+vha_502,Alexandria VA Medical Center,VA Medical Center (VAMC),31.35522426,-92.43435778,Pineville,LA
+vha_502GA,Jennings VA Clinic,Primary Care CBOC,30.23827527,-92.66139,Jennings,LA
+vha_502GB,Lafayette VA Clinic,Multi-Specialty CBOC,30.18732984,-92.07497259,Lafayette,LA
+vha_502GE,Douglas Fournet Department of Veterans Affairs Clinic,Multi-Specialty CBOC,30.19183434,-93.17996927,Lake Charles,LA
+vha_502GF,Fort Polk VA Clinic,Primary Care CBOC,31.12013137,-93.24841995,Leesville,LA
+vha_502GG,Natchitoches VA Clinic,Primary Care CBOC,31.75299346,-93.07140663,Natchitoches,LA
+vha_503,James E. Van Zandt Veterans' Administration Medical Center,VA Medical Center (VAMC),40.4884295,-78.39864981,Altoona,PA
+vha_503GA,Johnstown VA Clinic,Multi-Specialty CBOC,40.299948,-78.8320755,Johnstown,PA
+vha_503GB,DuBois VA Clinic,Multi-Specialty CBOC,41.1236784,-78.72859777,DuBois,PA
+vha_503GC,State College VA Clinic,Multi-Specialty CBOC,40.827492,-77.805954,State College,PA
+vha_503GD,Huntingdon County VA Clinic,Multi-Specialty CBOC,40.4698,-78.0443,Huntingdon,PA
+vha_503GE,Indiana County VA Clinic,Multi-Specialty CBOC,40.60685175,-79.15317594,Indiana,PA
+vha_504,Thomas E. Creek Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),35.204049,-101.906595,Amarillo,TX
+vha_504BY,Lubbock VA Clinic,Multi-Specialty CBOC,33.59240678,-101.89060654,Lubbock,TX
+vha_504BZ,Clovis VA Clinic,Primary Care CBOC,34.43346,-103.1944635,Clovis,NM
+vha_506,Lieutenant Colonel Charles S. Kettles VA Medical Center,VA Medical Center (VAMC),42.28478444,-83.71412259,Ann Arbor,MI
+vha_506GA,Toledo VA Clinic,Multi-Specialty CBOC,41.618907,-83.6033535,Toledo,OH
+vha_506GB,Flint VA Clinic,Primary Care CBOC,42.992235,-83.7731385,Flint,MI
+vha_506GC,Jackson VA Clinic,Primary Care CBOC,42.23519846,-84.33560473,Michigan Center,MI
+vha_506GD,Major General Oliver W. Dillard VA Clinic,Multi-Specialty CBOC,42.3264086,-83.43387122,Canton,MI
+vha_506GE,Howell VA Clinic,Primary Care CBOC,42.59145584,-83.88686776,Howell,MI
+vha_506GF,Adrian VA Clinic,Primary Care CBOC,41.9127527,-84.04780527,Adrian,MI
+vha_508,Joseph Maxwell Cleland Atlanta VA Medical Center,VA Medical Center (VAMC),33.801939,-84.3130305,Decatur,GA
+vha_508GA,Fort McPherson VA Clinic,VA Medical Center (VAMC),33.70639702,-84.42929863,Atlanta,GA
+vha_508GE,Oakwood VA Clinic,Multi-Specialty CBOC,34.2075504,-83.89232499,Flowery Branch,GA
+vha_508GF,West Cobb County VA Clinic,Primary Care CBOC,33.94630601,-84.68583112,Marietta,GA
+vha_508GG,Stockbridge VA Clinic,Primary Care CBOC,33.51200473,-84.22515668,Stockbridge,GA
+vha_508GH,Lawrenceville VA Clinic,Primary Care CBOC,33.96821253,-84.0094878,Lawrenceville,GA
+vha_508GI,Newnan VA Clinic,Primary Care CBOC,33.40093446,-84.71064776,Newnan,GA
+vha_508GJ,Blairsville VA Clinic,Multi-Specialty CBOC,34.88665254,-83.94029134,Blairsville,GA
+vha_508GK,Trinka Davis Veterans Village,VA Medical Center (VAMC),33.58937018,-85.05722954,Carrollton,GA
+vha_508GL,Rome VA Clinic,Primary Care CBOC,34.22016896,-85.15481699,Rome,GA
+vha_508GM,Pickens County VA Clinic,Primary Care CBOC,34.46277308,-84.4161397,Jasper,GA
+vha_508GN,Covington VA Clinic,Primary Care CBOC,33.57893605,-83.83487351,Covington,GA
+vha_508GQ,Cobb County VA Clinic,Multi-Specialty CBOC,33.98209773,-84.56064966,Marietta,GA
+vha_508GS,Pike County VA Clinic,Multi-Specialty CBOC,33.11780147,-84.33511087,Zebulon,GA
+vha_508QE,Gwinnett County VA Clinic,Primary Care CBOC,33.96962413,-84.03521497,Lawrenceville,GA
+vha_508QF,Atlanta VA Clinic,Multi-Specialty CBOC,33.78142043,-84.27757463,Decatur,GA
+vha_508QJ,Tucker VA Clinic,Multi-Specialty CBOC,33.85370616,-84.24925751,Atlanta,GA
+vha_509,Charlie Norwood Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),33.4728,-81.986535,Augusta,GA
+vha_509A0,Augusta VA Medical Center-Uptown,VA Medical Center (VAMC),33.46768426,-82.02573279,Augusta,GA
+vha_509GA,Athens VA Clinic,Multi-Specialty CBOC,33.98818461,-83.34274468,Athens,GA
+vha_509GB,Aiken VA Clinic,Multi-Specialty CBOC,33.52106695,-81.72036516,Aiken,SC
+vha_509QA,Ray Hendrix Department Of Veterans Affairs Clinic,Primary Care CBOC,32.44099844,-81.76608127,Statesboro,GA
+vha_512,Baltimore VA Medical Center,VA Medical Center (VAMC),39.289743,-76.6244745,Baltimore,MD
+vha_512A5,Perry Point VA Medical Center,VA Medical Center (VAMC),39.55124523,-76.06603678,Perry Point,MD
+vha_512GA,Cambridge VA Clinic,Multi-Specialty CBOC,38.55080039,-76.05350795,Cambridge,MD
+vha_512GC,Glen Burnie VA Clinic,Multi-Specialty CBOC,39.14822906,-76.64263946,Glen Burnie,MD
+vha_512GD,Loch Raven VA Medical Center,VA Medical Center (VAMC),39.33617627,-76.59749567,Baltimore,MD
+vha_512GE,Pocomoke City VA Clinic,Primary Care CBOC,38.06169422,-75.54891254,Pocomoke City,MD
+vha_512GF,Eastern Baltimore County VA Clinic,Primary Care CBOC,39.35782227,-76.47052255,Rosedale,MD
+vha_512GG,Fort Meade VA Clinic,Primary Care CBOC,39.09661679,-76.72880548,Fort Meade,MD
+vha_515,Battle Creek VA Medical Center,VA Medical Center (VAMC),42.3472323,-85.29793384,Battle Creek,MI
+vha_515BY,Wyoming VA Clinic,Multi-Specialty CBOC,42.85817905,-85.71426122,Wyoming,MI
+vha_515GA,Muskegon VA Clinic,Multi-Specialty CBOC,43.2342933,-86.17581711,Muskegon,MI
+vha_515GB,Lansing VA Clinic,Multi-Specialty CBOC,42.67517853,-84.54717983,Lansing,MI
+vha_515GC,Benton Harbor VA Clinic,Primary Care CBOC,42.08192662,-86.42526399,Benton Harbor,MI
+vha_516,C.W. Bill Young Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),27.81385653,-82.77938903,Bay Pines,FL
+vha_516GA,Sarasota VA Clinic,Multi-Specialty CBOC,27.29876551,-82.45631465,Sarasota,FL
+vha_516GB,St. Petersburg VA Clinic,Primary Care CBOC,27.78066,-82.6472745,St. Petersburg,FL
+vha_516GC,North Pinellas VA Clinic,Primary Care CBOC,28.01247995,-82.73506757,Clearwater,FL
+vha_516GD,Bradenton VA Clinic,Multi-Specialty CBOC,27.492975,-82.4925465,Bradenton,FL
+vha_516GE,Port Charlotte VA Clinic,Multi-Specialty CBOC,26.966556,-82.082466,Port Charlotte,FL
+vha_516GF,Naples VA Clinic,Primary Care CBOC,26.15943177,-81.78695934,Naples,FL
+vha_516GH,Sebring VA Clinic,Primary Care CBOC,27.50810258,-81.49647989,Sebring,FL
+vha_517,Beckley VA Medical Center,VA Medical Center (VAMC),37.76603684,-81.19195132,Beckley,WV
+vha_517QA,Princeton VA Clinic,Primary Care CBOC,37.35941427,-81.10734934,Princeton,WV
+vha_518,Edith Nourse Rogers Memorial Veterans' Hospital,VA Medical Center (VAMC),42.50367478,-71.2726766,Bedford,MA
+vha_518GA,Lynn VA Clinic,Multi-Specialty CBOC,42.470514,-70.960023,Lynn,MA
+vha_518GB,Haverhill VA Clinic,Multi-Specialty CBOC,42.776001,-71.0679465,Haverhill,MA
+vha_518GE,Gloucester VA Clinic,Primary Care CBOC,42.61311041,-70.66075311,Gloucester,MA
+vha_519,"George H. O'Brien, Jr., Department of Veterans Affairs Medical Center",VA Medical Center (VAMC),32.23192581,-101.47112688,Big Spring,TX
+vha_519GA,Wilson and Young Medal of Honor VA Clinic,Multi-Specialty CBOC,31.92102,-102.288618,Odessa,TX
+vha_519HC,Abilene VA Clinic,Multi-Specialty CBOC,32.404671,-99.766152,Abilene,TX
+vha_519HF,Colonel Charles and JoAnne Powell VA Clinic,Multi-Specialty CBOC,31.4251648,-100.49589776,San Angelo,TX
+vha_520,Biloxi VA Medical Center,VA Medical Center (VAMC),30.40904262,-88.9471823,Biloxi,MS
+vha_520BZ,Pensacola VA Clinic,Multi-Specialty CBOC,30.40046729,-87.29288382,Pensacola,FL
+vha_520GA,Mobile VA Clinic,Multi-Specialty CBOC,30.59883444,-88.1571183,Mobile,AL
+vha_520GB,Panama City Beach VA Clinic,Primary Care CBOC,30.159828,-85.743216,Panama City Beach,FL
+vha_520GC,Eglin Air Force Base VA Clinic,Multi-Specialty CBOC,30.46216553,-86.55942469,Eglin Air Force Base,FL
+vha_521,Birmingham VA Medical Center,VA Medical Center (VAMC),33.504219,-86.8016835,Birmingham,AL
+vha_521GA,Huntsville VA Clinic,Multi-Specialty CBOC,34.726446,-86.621211,Huntsville,AL
+vha_521GC,Florence VA Clinic,Primary Care CBOC,34.75111386,-87.68061846,Sheffield,AL
+vha_521GD,Rainbow City VA Clinic,Primary Care CBOC,33.96324949,-86.03322839,Gadsden,AL
+vha_521GE,Oxford VA Clinic,Multi-Specialty CBOC,33.61274559,-85.79683268,Oxford,AL
+vha_521GF,Jasper VA Clinic,Primary Care CBOC,33.83910677,-87.2429667,Jasper,AL
+vha_521GG,Bessemer VA Clinic,Primary Care CBOC,33.37497391,-86.99006317,Bessemer,AL
+vha_521GH,Childersburg VA Clinic,Primary Care CBOC,33.280588,-86.35668113,Childersburg,AL
+vha_521GI,Colonel Ola Lee Mize Department of Veterans Affairs Clinic,Primary Care CBOC,34.306403,-86.278714,Guntersville,AL
+vha_521GJ,Birmingham VA Clinic,Multi-Specialty CBOC,33.50877404,-86.79366509,Birmingham,AL
+vha_521GK,Huntsville West VA Clinic,Primary Care CBOC,34.69847494,-86.66168716,Huntsville,AL
+vha_523,Jamaica Plain VA Medical Center,VA Medical Center (VAMC),42.32714719,-71.1110553,Boston,MA
+vha_523A4,West Roxbury VA Medical Center,VA Medical Center (VAMC),42.274242,-71.171856,West Roxbury,MA
+vha_523A5,Brockton VA Medical Center,VA Medical Center (VAMC),42.060906,-71.051868,Brockton,MA
+vha_523BY,Lowell VA Clinic,Multi-Specialty CBOC,42.61937432,-71.31536985,Lowell,MA
+vha_523GA,Framingham VA Clinic,Primary Care CBOC,42.28301175,-71.41777479,Framingham,MA
+vha_523GD,Plymouth VA Clinic,Primary Care CBOC,41.923754,-70.65677635,Plymouth,MA
+vha_526,James J. Peters Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),40.868667,-73.9049985,Bronx,NY
+vha_526GA,White Plains VA Clinic,Primary Care CBOC,41.03277655,-73.76258981,White Plains,NY
+vha_526GB,Yonkers VA Clinic,Primary Care CBOC,40.93461513,-73.9012035,Yonkers,NY
+vha_528,Buffalo VA Medical Center,VA Medical Center (VAMC),42.951213,-78.81370154,Buffalo,NY
+vha_528A4,Batavia VA Medical Center,VA Medical Center (VAMC),43.01068917,-78.20073376,Batavia,NY
+vha_528A5,Canandaigua VA Medical Center,VA Medical Center (VAMC),42.9008251,-77.27086424,Canandaigua,NY
+vha_528A6,Bath VA Medical Center,VA Medical Center (VAMC),42.3434334,-77.34724867,Bath,NY
+vha_528A7,Syracuse VA Medical Center,VA Medical Center (VAMC),43.03835653,-76.1382625,Syracuse,NY
+vha_528A8,Samuel S. Stratton Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),42.65073,-73.771938,Albany,NY
+vha_528G4,Elmira VA Clinic,Primary Care CBOC,42.11089857,-76.82030439,Elmira,NY
+vha_528G5,Auburn VA Clinic,Primary Care CBOC,42.9332785,-76.55944097,Auburn,NY
+vha_528G8,Wellsville VA Clinic,Primary Care CBOC,42.14903589,-77.97369424,Wellsville,NY
+vha_528G9,Tompkins County VA Clinic,Primary Care CBOC,42.482925,-76.484925,Ithaca,NY
+vha_528GB,Jamestown VA Clinic,Multi-Specialty CBOC,42.082209,-79.2545805,Jamestown,NY
+vha_528GC,Dunkirk VA Clinic,Primary Care CBOC,42.457572,-79.3320795,Dunkirk,NY
+vha_528GD,Niagara Falls VA Clinic,Primary Care CBOC,43.09491977,-79.04631296,Niagara Falls,NY
+vha_528GK,Lockport VA Clinic,Primary Care CBOC,43.1476797,-78.6968427,Lockport,NY
+vha_528GL,Potsdam VA Clinic,Primary Care CBOC,44.685747,-74.989314,Potsdam,NY
+vha_528GM,Donald J. Mitchell Department of Veterans Affairs Outpatient Clinic,Multi-Specialty CBOC,43.21306469,-75.41778418,Rome,NY
+vha_528GN,Binghamton VA Clinic,Multi-Specialty CBOC,42.10073713,-75.90400991,Binghamton,NY
+vha_528GO,Watertown VA Clinic,Primary Care CBOC,43.982217,-75.9432015,Watertown,NY
+vha_528GP,Oswego VA Clinic,Primary Care CBOC,43.46334,-76.482666,Oswego,NY
+vha_528GQ,West Seneca VA Clinic,Primary Care CBOC,42.82662664,-78.75336589,West Seneca,NY
+vha_528GR,Olean VA Clinic,Multi-Specialty CBOC,42.084612,-78.43001903,Olean,NY
+vha_528GT,Glens Falls VA Clinic,Primary Care CBOC,43.31241827,-73.64364241,Glens Falls,NY
+vha_528GV,Plattsburgh VA Clinic,Primary Care CBOC,44.700093,-73.457775,Plattsburgh,NY
+vha_528GW,Schenectady VA Clinic,Primary Care CBOC,42.7852374,-73.94459627,Schenectady,NY
+vha_528GY,Clifton Park VA Clinic,Primary Care CBOC,42.869196,-73.807362,Clifton Park,NY
+vha_528GZ,Kingston VA Clinic,Primary Care CBOC,41.97104714,-73.98761245,Kingston,NY
+vha_528QC,Rochester Calkins VA Clinic,Multi-Specialty CBOC,43.06828614,-77.63398787,Rochester,NY
+vha_529,Abie Abraham VA Clinic,Multi-Specialty CBOC,40.888683,-79.9445205,Butler,PA
+vha_529A4,Butler VA Medical Center,VA Medical Center (VAMC),40.87407595,-79.94225005,Butler,PA
+vha_529GA,Michael A. Marzano Department of Veterans Affairs Outpatient Clinic,Primary Care CBOC,41.25434928,-80.45166016,Hermitage,PA
+vha_529GB,Lawrence County VA Clinic,Primary Care CBOC,40.983912,-80.310096,New Castle,PA
+vha_529GC,Armstrong County VA Clinic,Primary Care CBOC,40.81425093,-79.54544189,Kittanning,PA
+vha_529GF,Cranberry Township VA Clinic,Primary Care CBOC,40.68352779,-80.11107836,Cranberry Township,PA
+vha_531,Boise VA Medical Center,VA Medical Center (VAMC),43.621065,-116.1904185,Boise,ID
+vha_531GE,Twin Falls VA Clinic,Primary Care CBOC,42.55486677,-114.46688751,Twin Falls,ID
+vha_531GG,Caldwell VA Clinic,Multi-Specialty CBOC,43.66445021,-116.647992,Caldwell,ID
+vha_531GI,Mountain Home VA Clinic,Primary Care CBOC,43.13778295,-115.69252866,Mountain Home,ID
+vha_534,Ralph H. Johnson Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),32.784471,-79.954146,Charleston,SC
+vha_534BY,Savannah VA Clinic,Multi-Specialty CBOC,31.98543511,-81.17099981,Savannah,GA
+vha_534GB,Myrtle Beach VA Clinic,Multi-Specialty CBOC,33.67741419,-78.94529931,Myrtle Beach,SC
+vha_534GC,Beaufort VA Clinic,Multi-Specialty CBOC,32.3919543,-80.68559184,Beaufort,SC
+vha_534GD,Goose Creek VA Clinic,Multi-Specialty CBOC,32.96639857,-79.96437579,Goose Creek,SC
+vha_534GE,"John Gibson, Dan James, William Sapp, and Frankie Smiley VA Clinic",Multi-Specialty CBOC,31.84890928,-81.58899894,Hinesville,GA
+vha_534GF,North Charleston VA Clinic,Multi-Specialty CBOC,32.913891,-80.025102,North Charleston,SC
+vha_534GG,Brunswick VA Clinic,Multi-Specialty CBOC,31.203927,-81.504486,Brunswick,GA
+vha_537,Jesse Brown Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),41.87078943,-87.67642646,Chicago,IL
+vha_537BY,"Adam Benjamin Jr., Veterans' Administration Outpatient Clinic",Multi-Specialty CBOC,41.44910292,-87.34054537,Crown Point,IN
+vha_537GA,Chicago Heights VA Clinic,Primary Care CBOC,41.52644624,-87.65459513,Chicago Heights,IL
+vha_537GD,Lakeside VA Clinic,Primary Care CBOC,41.8933409,-87.62211777,Chicago,IL
+vha_537HA,Auburn Gresham VA Clinic,Primary Care CBOC,41.75326247,-87.64405954,Chicago,IL
+vha_538,Chillicothe VA Medical Center,VA Medical Center (VAMC),39.39081338,-83.0126848,Chillicothe,OH
+vha_538GA,Athens VA Clinic,Multi-Specialty CBOC,39.37540732,-82.13436367,The Plains,OH
+vha_538GB,Portsmouth VA Clinic,Primary Care CBOC,38.75331233,-82.93380591,New Boston,OH
+vha_538GC,Marietta VA Clinic,Primary Care CBOC,39.36443904,-81.3912689,Marietta,OH
+vha_538GD,Lancaster VA Clinic,Primary Care CBOC,39.7419,-82.6349,Lancaster,OH
+vha_538GE,Cambridge VA Clinic,Primary Care CBOC,40.00252672,-81.57671847,Cambridge,OH
+vha_538GF,Wilmington VA Clinic,Primary Care CBOC,39.44541706,-83.82077502,Wilmington,OH
+vha_539,Cincinnati VA Medical Center,VA Medical Center (VAMC),39.13815487,-84.5095002,Cincinnati,OH
+vha_539GA,Bellevue VA Clinic,Primary Care CBOC,39.100959,-84.484638,Bellevue,KY
+vha_539GB,Clermont County VA Clinic,Multi-Specialty CBOC,39.0912,-84.2863,Cincinnati,OH
+vha_539GC,Dearborn VA Clinic,Multi-Specialty CBOC,39.11274703,-84.88569777,Lawrenceburg,IN
+vha_539GD,Florence VA Clinic,Multi-Specialty CBOC,39.013029,-84.6271035,Florence,KY
+vha_539GE,Hamilton VA Clinic,Multi-Specialty CBOC,39.37870816,-84.51096911,Hamilton,OH
+vha_539GF,Georgetown VA Clinic,Multi-Specialty CBOC,38.85673704,-83.89813304,Georgetown,OH
+vha_540,Louis A. Johnson Veterans' Administration Medical Center,VA Medical Center (VAMC),39.27033903,-80.36142251,Clarksburg,WV
+vha_540GB,Wood County VA Clinic,Multi-Specialty CBOC,39.28193568,-81.55006974,Parkersburg,WV
+vha_540GD,Monongalia County VA Clinic,Multi-Specialty CBOC,39.62830239,-79.98628342,Westover,WV
+vha_541,Louis Stokes Cleveland Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),41.51266301,-81.61330533,Cleveland,OH
+vha_541BY,Canton VA Clinic,Multi-Specialty CBOC,40.793274,-81.3771945,Canton,OH
+vha_541BZ,Carl Nunziato VA Clinic,Multi-Specialty CBOC,41.12395341,-80.66331412,Youngstown,OH
+vha_541GB,Lorain VA Clinic,Multi-Specialty CBOC,41.42105379,-82.07706235,Sheffield Village,OH
+vha_541GC,Sandusky VA Clinic,Multi-Specialty CBOC,41.43744698,-82.71285722,Sandusky,OH
+vha_541GD,David F. Winder Department of Veterans Affairs Community Based Outpatient Clinic,Multi-Specialty CBOC,40.73575161,-82.55156971,Mansfield,OH
+vha_541GF,Lake County VA Clinic,Multi-Specialty CBOC,41.62321926,-81.43835385,Willoughby,OH
+vha_541GG,Akron VA Clinic,Multi-Specialty CBOC,41.029128,-81.529002,Akron,OH
+vha_541GH,East Liverpool VA Clinic,Multi-Specialty CBOC,40.67315413,-80.57818823,Calcutta,OH
+vha_541GI,Warren VA Clinic,Primary Care CBOC,41.24652964,-80.83480505,Warren,OH
+vha_541GJ,New Philadelphia VA Clinic,Primary Care CBOC,40.50639848,-81.45682508,New Philadelphia,OH
+vha_541GK,Ravenna VA Clinic,Primary Care CBOC,41.1786,-81.2563,Ravenna,OH
+vha_541GL,Parma VA Clinic,Multi-Specialty CBOC,41.4184726,-81.74646127,Parma,OH
+vha_541QB,Cleveland VA Clinic-Euclid,Multi-Specialty CBOC,41.503689,-81.6410655,Cleveland,OH
+vha_542,Coatesville VA Medical Center,VA Medical Center (VAMC),39.998097,-75.7963125,Coatesville,PA
+vha_542GA,Delaware County VA Clinic,Primary Care CBOC,39.97519719,-75.44244579,Newtown Square,PA
+vha_542GE,West Norriton VA Clinic,Multi-Specialty CBOC,40.12324715,-75.4011093,Norristown,PA
+vha_544,Wm. Jennings Bryan Dorn Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),33.976395,-80.960958,Columbia,SC
+vha_544BZ,Lance Corporal Dana Cornell Darnell VA Clinic,Multi-Specialty CBOC,34.814934,-82.41606,Greenville,SC
+vha_544GB,Florence VA Clinic,Multi-Specialty CBOC,34.16722454,-79.82750526,Florence,SC
+vha_544GC,Rock Hill VA Clinic,Primary Care CBOC,34.93058757,-80.99720622,Rock Hill,SC
+vha_544GD,Anderson VA Clinic,Multi-Specialty CBOC,34.57269907,-82.62396889,Anderson,SC
+vha_544GE,Orangeburg VA Clinic,Primary Care CBOC,33.47477744,-80.85250367,Orangeburg,SC
+vha_544GF,Sumter VA Clinic,Primary Care CBOC,33.94957811,-80.36885486,Sumter,SC
+vha_544GG,Spartanburg VA Clinic,Primary Care CBOC,34.99248044,-81.94296537,Spartanburg,SC
+vha_546,Bruce W. Carter Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),25.79096193,-80.21812557,Miami,FL
+vha_546BZ,"William ""Bill"" Kling Department of Veterans Affairs Outpatient Clinic",Multi-Specialty CBOC,26.19364651,-80.28120133,Sunrise,FL
+vha_546GA,Miami Flagler VA Clinic,Primary Care CBOC,25.77334969,-80.21946944,Miami,FL
+vha_546GB,Key West VA Clinic,Primary Care CBOC,24.56926736,-81.75046078,Key West,FL
+vha_546GC,Homestead VA Clinic,Multi-Specialty CBOC,25.47939385,-80.4775195,Homestead,FL
+vha_546GD,Pembroke Pines VA Clinic,Primary Care CBOC,26.0314371,-80.23598337,Hollywood,FL
+vha_546GF,Hollywood VA Clinic,Primary Care CBOC,26.00298853,-80.18084917,Hollywood,FL
+vha_546GH,Deerfield Beach VA Clinic,Primary Care CBOC,26.30392391,-80.1329457,Deerfield Beach,FL
+vha_548,Thomas H. Corey VA Medical Center,VA Medical Center (VAMC),26.786079,-80.1117675,West Palm Beach,FL
+vha_548GA,Fort Pierce VA Clinic,Primary Care CBOC,27.429102,-80.3505645,Fort Pierce,FL
+vha_548GB,Delray Beach VA Clinic,Multi-Specialty CBOC,26.438103,-80.118387,Delray Beach,FL
+vha_548GC,Stuart VA Clinic,Primary Care CBOC,27.16173171,-80.24055997,Stuart,FL
+vha_548GD,Boca Raton VA Clinic,Primary Care CBOC,26.35850399,-80.10453053,Boca Raton,FL
+vha_548GE,Vero Beach VA Clinic,Primary Care CBOC,27.63255628,-80.38021807,Vero Beach,FL
+vha_548GF,Okeechobee VA Clinic,Primary Care CBOC,27.25614877,-80.82995034,Okeechobee,FL
+vha_549,Dallas VA Medical Center,VA Medical Center (VAMC),32.694444,-96.791634,Dallas,TX
+vha_549A4,Sam Rayburn Memorial Veterans Center,VA Medical Center (VAMC),33.58161396,-96.16726047,Bonham,TX
+vha_549A5,Garland VA Medical Center,Multi-Specialty CBOC,32.91860846,-96.66199796,Garland,TX
+vha_549BY,Fort Worth VA Clinic,Multi-Specialty CBOC,32.66918174,-97.30015204,Fort Worth,TX
+vha_549GD,Denton VA Clinic,Primary Care CBOC,33.19124245,-97.11156756,Denton,TX
+vha_549GE,Decatur VA Clinic,Primary Care CBOC,33.23156569,-97.60825891,Decatur,TX
+vha_549GF,Granbury VA Clinic,Primary Care CBOC,32.42518847,-97.8086708,Granbury,TX
+vha_549GH,Greenville VA Clinic,Primary Care CBOC,33.08644832,-96.08041449,Greenville,TX
+vha_549GJ,Sherman VA Clinic,Primary Care CBOC,33.65396051,-96.60652625,Sherman,TX
+vha_549GL,U.S. Congressman Sam Johnson Memorial VA Clinic,Primary Care CBOC,33.01920164,-96.76429567,Plano,TX
+vha_549GM,Grand Prairie VA Clinic,Primary Care CBOC,32.734305,-97.0498125,Grand Prairie,TX
+vha_549GN,Tyler Centennial VA Clinic,Multi-Specialty CBOC,32.244984,-95.285538,Tyler,TX
+vha_550,Danville VA Medical Center,VA Medical Center (VAMC),40.13173717,-87.59232405,Danville,IL
+vha_550BY,Bob Michel Department of Veterans Affairs Outpatient Clinic,Multi-Specialty CBOC,40.78264392,-89.67930845,Peoria,IL
+vha_550GA,Decatur VA Clinic,Multi-Specialty CBOC,39.84820039,-89.01490469,Decatur,IL
+vha_550GD,Springfield VA Clinic,Multi-Specialty CBOC,39.77455468,-89.64860468,Springfield,IL
+vha_550GF,Mattoon VA Clinic,Primary Care CBOC,39.47837434,-88.37657711,Mattoon,IL
+vha_550GG,Bloomington VA Clinic,Multi-Specialty CBOC,40.45095922,-88.9880427,Bloomington,IL
+vha_550GH,Champaign VA Clinic,Primary Care CBOC,40.09637833,-88.27645108,Champaign,IL
+vha_552,Dayton VA Medical Center,VA Medical Center (VAMC),39.74935073,-84.25320014,Dayton,OH
+vha_552GA,Middletown VA Clinic,Multi-Specialty CBOC,39.50603012,-84.3164749,Middletown,OH
+vha_552GB,Lima VA Clinic,Multi-Specialty CBOC,40.74138553,-84.11518881,Lima,OH
+vha_552GC,Richmond VA Clinic,Multi-Specialty CBOC,39.84070762,-84.88781738,Richmond,IN
+vha_552GD,Springfield VA Clinic,Multi-Specialty CBOC,39.94281,-83.802897,Springfield,OH
+vha_553,John D. Dingell Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),42.355575,-83.059074,Detroit,MI
+vha_553GA,Yale VA Clinic,Primary Care CBOC,43.11500106,-82.79106158,Yale,MI
+vha_553GB,Pontiac VA Clinic,Primary Care CBOC,42.614451,-83.272545,Pontiac,MI
+vha_553GD,Downriver VA Clinic,Primary Care CBOC,42.1545397,-83.18882375,Trenton,MI
+vha_554,Rocky Mountain Regional VA Medical Center,VA Medical Center (VAMC),39.74450645,-104.83095187,Aurora,CO
+vha_554GB,Lieutenant Colonel John W. Mosley VA Clinic,Primary Care CBOC,39.63858154,-104.73318457,Aurora,CO
+vha_554GC,Golden VA Clinic,Multi-Specialty CBOC,39.73374,-105.199002,Golden,CO
+vha_554GD,PFC James Dunn VA Clinic,Multi-Specialty CBOC,38.3233524,-104.6192155,Pueblo,CO
+vha_554GE,PFC Floyd K. Lindstrom Department of Veterans Affairs Clinic,Multi-Specialty CBOC,38.87413544,-104.8453591,Colorado Springs,CO
+vha_554GF,Alamosa VA Clinic,Primary Care CBOC,37.47960014,-105.90275638,Alamosa,CO
+vha_554GK,Union Boulevard VA Clinic,Primary Care CBOC,38.887668,-104.7874905,Colorado Springs,CO
+vha_554GL,Englewood VA Clinic,Primary Care CBOC,39.6531181,-104.98168947,Englewood,CO
+vha_554GM,Space Center VA Clinic,Primary Care CBOC,38.84057898,-104.72696007,Colorado Springs,CO
+vha_556,Captain James A. Lovell Federal Health Care Center,VA Medical Center (VAMC),42.306795,-87.8605335,North Chicago,IL
+vha_556GA,Evanston VA Clinic,Primary Care CBOC,42.04105717,-87.70132293,Evanston,IL
+vha_556GC,McHenry VA Clinic,Primary Care CBOC,42.32297151,-88.27049842,McHenry,IL
+vha_556GD,Kenosha VA Clinic,Primary Care CBOC,42.555366,-87.8343705,Kenosha,WI
+vha_557,Carl Vinson Veterans' Administration Medical Center,VA Medical Center (VAMC),32.5382436,-82.94035771,Dublin,GA
+vha_557GA,Macon VA Clinic,Multi-Specialty CBOC,32.83395561,-83.74291865,Macon,GA
+vha_557GB,Albany VA Clinic,Multi-Specialty CBOC,31.55072775,-84.06387515,Albany,GA
+vha_557GC,Milledgeville VA Clinic,Primary Care CBOC,33.05029243,-83.21356413,Milledgeville,GA
+vha_557GF,Tifton VA Clinic,Primary Care CBOC,31.47128228,-83.50946732,Tifton,GA
+vha_557HA,Perry VA Clinic,Multi-Specialty CBOC,32.45927033,-83.72377469,Perry,GA
+vha_558,Durham VA Medical Center,VA Medical Center (VAMC),36.009522,-78.9397155,Durham,NC
+vha_558BY,Garner VA Clinic,Primary Care CBOC,35.65503851,-78.61379671,Garner,NC
+vha_558GA,Greenville VA Clinic,Multi-Specialty CBOC,35.61679689,-77.39924672,Greenville,NC
+vha_558GC,Morehead City VA Clinic,Multi-Specialty CBOC,34.725789,-76.7430045,Morehead City,NC
+vha_558GD,Durham County VA Clinic,Primary Care CBOC,36.031464,-78.9351615,Durham,NC
+vha_558GH,Clayton-East Raleigh VA Clinic,Multi-Specialty CBOC,35.65538787,-78.47287739,Clayton,NC
+vha_558GI,Croasdaile VA Clinic,Multi-Specialty CBOC,36.02507671,-78.9477407,Durham,NC
+vha_561,East Orange VA Medical Center,VA Medical Center (VAMC),40.75380161,-74.23432989,East Orange,NJ
+vha_561A4,Lyons VA Medical Center,VA Medical Center (VAMC),40.66583734,-74.55435245,Lyons,NJ
+vha_561BZ,Leonard G. ‘‘Bud’’ Lomell VA Clinic,Multi-Specialty CBOC,39.97149271,-74.18379207,Toms River,NJ
+vha_561GA,Hamilton VA Clinic,Primary Care CBOC,40.25956909,-74.67751858,Hamilton,NJ
+vha_561GD,Hackensack VA Clinic,Primary Care CBOC,40.89563983,-74.0521066,Hackensack,NJ
+vha_561GE,Jersey City VA Clinic,Primary Care CBOC,40.71982227,-74.04397858,Jersey City,NJ
+vha_561GF,Piscataway VA Clinic,Primary Care CBOC,40.55441727,-74.47656215,Piscataway,NJ
+vha_561GH,Morristown VA Clinic,Primary Care CBOC,40.83241685,-74.52139004,Morristown,NJ
+vha_561GI,Tinton Falls VA Clinic,Multi-Specialty CBOC,40.32659945,-74.07592881,Tinton Falls,NJ
+vha_561GJ,Paterson VA Clinic,Primary Care CBOC,40.90490066,-74.16587658,Paterson,NJ
+vha_562,Erie VA Medical Center,VA Medical Center (VAMC),42.102126,-80.0630415,Erie,PA
+vha_562GA,Crawford County VA Clinic,Multi-Specialty CBOC,41.62009813,-80.20229342,Meadville,PA
+vha_562GB,Ashtabula County VA Clinic,Multi-Specialty CBOC,41.88208148,-80.8114482,Ashtabula,OH
+vha_562GD,Venango County VA Clinic,Multi-Specialty CBOC,41.35145143,-79.72186227,Franklin,PA
+vha_562GE,Warren County VA Clinic,Multi-Specialty CBOC,41.90562983,-79.15204375,Warren,PA
+vha_564,Fayetteville VA Medical Center,VA Medical Center (VAMC),36.079857,-94.158288,Fayetteville,AR
+vha_564BY,Gene Taylor Veterans' Outpatient Clinic,Multi-Specialty CBOC,37.13832886,-93.31836446,Springfield,MO
+vha_564GA,Harrison VA Clinic,Primary Care CBOC,36.25285758,-93.12072908,Harrison,AR
+vha_564GB,Fort Smith VA Clinic,Multi-Specialty CBOC,35.34593477,-94.37106662,Fort Smith,AR
+vha_564GC,Branson VA Clinic,Multi-Specialty CBOC,36.66469339,-93.252018,Branson,MO
+vha_564GD,Ozark VA Clinic,Primary Care CBOC,35.487396,-93.855663,Ozark,AR
+vha_564GE,Jay VA Clinic,Primary Care CBOC,36.43575476,-94.78235694,Jay,OK
+vha_564GF,Joplin VA Clinic,Multi-Specialty CBOC,37.05637365,-94.4950002,Joplin,MO
+vha_565,Fayetteville VA Medical Center,VA Medical Center (VAMC),35.088003,-78.8767425,Fayetteville,NC
+vha_565GA,Jacksonville VA Clinic,Multi-Specialty CBOC,34.7949844,-77.41360822,Jacksonville,NC
+vha_565GC,Wilmington VA Clinic,Multi-Specialty CBOC,34.2687349,-77.9184078,Wilmington,NC
+vha_565GD,Hamlet VA Clinic,Primary Care CBOC,34.88532212,-79.7021522,Hamlet,NC
+vha_565GE,Robeson County VA Clinic,Primary Care CBOC,34.64722382,-79.16965016,Pembroke,NC
+vha_565GF,Goldsboro VA Clinic,Primary Care CBOC,35.40375566,-77.95395308,Goldsboro,NC
+vha_565GG,Lee County VA Clinic,Primary Care CBOC,35.43817906,-79.21354041,Sanford,NC
+vha_565GH,Brunswick County VA Clinic,Primary Care CBOC,34.007499,-78.2920485,Supply,NC
+vha_568,Fort Meade VA Medical Center,VA Medical Center (VAMC),44.41252355,-103.47486404,Fort Meade,SD
+vha_568A4,Hot Springs VA Medical Center,VA Medical Center (VAMC),43.43748086,-103.47485972,Hot Springs,SD
+vha_568GA,Rapid City VA Clinic,Multi-Specialty CBOC,44.02413434,-103.2519718,Rapid City,SD
+vha_568HH,Scottsbluff VA Clinic,Primary Care CBOC,41.85941934,-103.65316654,Scottsbluff,NE
+vha_570,Fresno VA Medical Center,VA Medical Center (VAMC),36.773487,-119.7790245,Fresno,CA
+vha_570GA,Merced VA Clinic,Multi-Specialty CBOC,37.330848,-120.46482,Merced,CA
+vha_570GB,Visalia VA Clinic,Multi-Specialty CBOC,36.334053,-119.2875975,Visalia,CA
+vha_570GC,Oakhurst VA Clinic,Multi-Specialty CBOC,37.33850042,-119.66928932,Oakhurst,CA
+vha_573,Malcom Randall Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),29.63851539,-82.34491086,Gainesville,FL
+vha_573A4,Lake City VA Medical Center,VA Medical Center (VAMC),30.18176793,-82.63691873,Lake City,FL
+vha_573BY,Jacksonville 1 VA Clinic,Multi-Specialty CBOC,30.342492,-81.6636915,Jacksonville,FL
+vha_573GA,Valdosta VA Clinic,Primary Care CBOC,30.82691528,-83.31380011,Valdosta,GA
+vha_573GD,Ocala VA Clinic,Multi-Specialty CBOC,29.13560459,-82.19801137,Ocala,FL
+vha_573GE,Leo C. Chase Jr. VA Clinic,Multi-Specialty CBOC,29.85946023,-81.34823744,Saint Augustine,FL
+vha_573GF,"Sergeant Ernest I. ""Boots"" Thomas VA Clinic",Multi-Specialty CBOC,30.409992,-84.2480415,Tallahassee,FL
+vha_573GI,The Villages VA Clinic,Multi-Specialty CBOC,28.98114654,-82.005156,The Villages,FL
+vha_573GJ,St. Marys VA Clinic,Primary Care CBOC,30.75139094,-81.57515885,St. Marys,GA
+vha_573GK,Marianna VA Clinic,Primary Care CBOC,30.74720411,-85.18180397,Marianna,FL
+vha_573GL,Palatka VA Clinic,Primary Care CBOC,29.65300655,-81.67171756,Palatka,FL
+vha_573GM,Waycross VA Clinic,Primary Care CBOC,31.21409831,-82.32999653,Waycross,GA
+vha_573GO,A.K. Baker VA Clinic,Primary Care CBOC,30.110256,-81.77715,Middleburg,FL
+vha_573QG,Jacksonville North VA Clinic,VA Medical Center (VAMC),30.49097986,-81.63128344,Jacksonville,FL
+vha_573QJ,Jacksonville 2 VA Clinic,Primary Care CBOC,30.284253,-81.601587,Jacksonville,FL
+vha_573QL,Gainesville VA Clinic,Multi-Specialty CBOC,29.60043433,-82.36792583,Gainesville,FL
+vha_575,Grand Junction VA Medical Center,VA Medical Center (VAMC),39.07727653,-108.540243,Grand Junction,CO
+vha_578,Edward Hines Junior Hospital,VA Medical Center (VAMC),41.851467,-87.8335425,Hines,IL
+vha_578GA,Joliet VA Clinic,Multi-Specialty CBOC,41.53522811,-88.05214414,Joliet,IL
+vha_578GC,Kankakee County VA Clinic,Primary Care CBOC,41.16267145,-87.87961032,Bourbonnais,IL
+vha_578GD,Aurora VA Clinic,Primary Care CBOC,41.80014893,-88.32524566,North Aurora,IL
+vha_578GE,Hoffman Estates VA Clinic,Primary Care CBOC,42.06805316,-88.19900324,Hoffman Estates,IL
+vha_578GF,LaSalle VA Clinic,Primary Care CBOC,41.35847234,-89.12204076,Peru,IL
+vha_578GG,Oak Lawn VA Clinic,Primary Care CBOC,41.70741335,-87.74031232,Oak Lawn,IL
+vha_580,Michael E. DeBakey Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),29.706138,-95.3863785,Houston,TX
+vha_580BY,Beaumont VA Clinic,Multi-Specialty CBOC,30.07769043,-94.13906251,Beaumont,TX
+vha_580BZ,Charles Wilson Department of Veterans Affairs Outpatient Clinic,Multi-Specialty CBOC,31.3570715,-94.76434578,Lufkin,TX
+vha_580GC,Galveston County VA Clinic,Primary Care CBOC,29.30617345,-94.77143581,Galveston,TX
+vha_580GD,Conroe VA Clinic,Multi-Specialty CBOC,30.282597,-95.4718875,Conroe,TX
+vha_580GE,Katy VA Clinic,Multi-Specialty CBOC,29.776905,-95.736474,Katy,TX
+vha_580GF,Lake Jackson VA Clinic,Primary Care CBOC,29.031741,-95.4570465,Lake Jackson,TX
+vha_580GG,Richmond VA Clinic,Multi-Specialty CBOC,29.555523,-95.7128985,Richmond,TX
+vha_580GH,Tomball VA Clinic,Multi-Specialty CBOC,30.092544,-95.6287485,Tomball,TX
+vha_580GJ,Texas City VA Clinic,Multi-Specialty CBOC,29.40042519,-95.01444942,Texas City,TX
+vha_580GK,Kingwood VA Clinic,Primary Care CBOC,30.00398458,-95.25240492,Humble,TX
+vha_581,"Hershel ""Woody"" Williams VA Medical Center",VA Medical Center (VAMC),38.37718073,-82.51686389,Huntington,WV
+vha_581GA,Prestonsburg VA Clinic,Primary Care CBOC,37.67125034,-82.77323368,Prestonsburg,KY
+vha_581GB,Charleston VA Clinic,Multi-Specialty CBOC,38.29554845,-81.75168301,South Charleston,WV
+vha_583,Richard L. Roudebush Veterans' Administration Medical Center,VA Medical Center (VAMC),39.777426,-86.187474,Indianapolis,IN
+vha_583GA,Terre Haute VA Clinic,Multi-Specialty CBOC,39.43793774,-87.34178608,Terre Haute,IN
+vha_583GB,Bloomington VA Clinic,Multi-Specialty CBOC,39.19596722,-86.57460757,Bloomington,IN
+vha_583GD,Brownsburg VA Clinic,Multi-Specialty CBOC,39.84806093,-86.36630294,Brownsburg,IN
+vha_583GE,Lafayette VA Clinic,Multi-Specialty CBOC,40.40489628,-86.82793411,Lafayette,IN
+vha_583GF,Wakeman VA Clinic,Multi-Specialty CBOC,39.36362617,-86.0319801,Edinburgh,IN
+vha_583GG,Shelbyville VA Clinic,Multi-Specialty CBOC,39.5573715,-85.78066719,Shelbyville,IN
+vha_585,Oscar G. Johnson Department of Veterans Affairs Medical Facility,VA Medical Center (VAMC),45.81002,-88.060176,Iron Mountain,MI
+vha_585GA,Hancock VA Clinic,Primary Care CBOC,47.13126744,-88.59189255,Hancock,MI
+vha_585GB,Rhinelander VA Clinic,Primary Care CBOC,45.63213345,-89.43135663,Rhinelander,WI
+vha_585GC,Menominee VA Clinic,Primary Care CBOC,45.10789419,-87.61659852,Menominee,MI
+vha_585GF,Manistique VA Clinic,Primary Care CBOC,45.94867596,-86.23085006,Manistique,MI
+vha_585GG,Gladstone VA Clinic,Primary Care CBOC,45.83816837,-87.03540682,Gladstone,MI
+vha_585HA,Marquette VA Clinic,Primary Care CBOC,46.55683647,-87.418152,Marquette,MI
+vha_585HB,Sault Saint Marie VA Clinic,Primary Care CBOC,46.46776656,-84.3674098,Sault Saint Marie,MI
+vha_586,G.V. (Sonny) Montgomery Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),32.327541,-90.16632,Jackson,MS
+vha_586GA,Kosciusko VA Clinic,Primary Care CBOC,33.05943904,-89.59466149,Kosciusko,MS
+vha_586GB,Meridian VA Clinic,Primary Care CBOC,32.36985654,-88.69958028,Meridian,MS
+vha_586GC,Greenville VA Clinic,Primary Care CBOC,33.37499869,-91.0396978,Greenville,MS
+vha_586GD,Hattiesburg VA Clinic,Primary Care CBOC,31.326192,-89.3679345,Hattiesburg,MS
+vha_586GE,Natchez VA Clinic,Primary Care CBOC,31.5647657,-91.3516379,Natchez,MS
+vha_586GF,Columbus VA Clinic,Primary Care CBOC,33.49327447,-88.36568936,Columbus,MS
+vha_586GG,McComb VA Clinic,Primary Care CBOC,31.24942349,-90.46807994,McComb,MS
+vha_589,Kansas City VA Medical Center,VA Medical Center (VAMC),39.063357,-94.526883,Kansas City,MO
+vha_589A4,Harry S. Truman Memorial Veterans' Hospital,VA Medical Center (VAMC),38.936817,-92.3291865,Columbia,MO
+vha_589A5,Colmery-O'Neil Veterans' Administration Medical Center,VA Medical Center (VAMC),39.0273447,-95.7249057,Topeka,KS
+vha_589A6,Dwight D. Eisenhower Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),39.277129,-94.89970647,Leavenworth,KS
+vha_589A7,Robert J. Dole Department of Veterans Affairs Medical and Regional Office Center,VA Medical Center (VAMC),37.681686,-97.2740115,Wichita,KS
+vha_589G1,Warrensburg VA Clinic,Multi-Specialty CBOC,38.77211585,-93.71945516,Warrensburg,MO
+vha_589G4,Hays VA Clinic,Primary Care CBOC,38.90080066,-99.31791248,Hays,KS
+vha_589G5,Parsons VA Clinic,Primary Care CBOC,37.3658595,-95.26499011,Parsons,KS
+vha_589G7,Hutchinson VA Clinic,Primary Care CBOC,38.08650553,-97.89497108,Hutchinson,KS
+vha_589G8,Jefferson City VA Clinic,Multi-Specialty CBOC,38.56901059,-92.2480511,Jefferson City,MO
+vha_589GB,Belton VA Clinic,Primary Care CBOC,38.80931917,-94.51079257,Belton,MO
+vha_589GC,Paola VA Clinic,Primary Care CBOC,38.57129122,-94.8561249,Paola,KS
+vha_589GD,Nevada VA Clinic,Primary Care CBOC,37.83685447,-94.34188933,Nevada,MO
+vha_589GE,Kirksville VA Clinic,Primary Care CBOC,40.2090145,-92.57930111,Kirksville,MO
+vha_589GF,Waynesville VA Clinic,Multi-Specialty CBOC,37.80950049,-92.21526712,Waynesville,MO
+vha_589GH,Camdenton VA Clinic,Multi-Specialty CBOC,38.00069767,-92.75970475,Camdenton,MO
+vha_589GI,St. Joseph VA Clinic,Primary Care CBOC,39.81145401,-94.80376397,St. Joseph,MO
+vha_589GJ,Captain Elwin Shopteese VA Clinic,Primary Care CBOC,39.12856354,-94.792113,Kansas City,KS
+vha_589GR,Lieutenant General Richard J. Seitz Community-Based Outpatient Clinic,Primary Care CBOC,39.01022006,-96.86433477,Junction City,KS
+vha_589GU,Lawrence VA Clinic,Multi-Specialty CBOC,38.96012539,-95.30544352,Lawrence,KS
+vha_589GV,Iola VA Clinic,Primary Care CBOC,37.92218562,-95.3874332,Iola,KS
+vha_589GW,Salina VA Clinic,Primary Care CBOC,38.84041952,-97.58860047,Salina,KS
+vha_589GX,Mexico VA Clinic,Primary Care CBOC,39.13758168,-91.89271407,Mexico,MO
+vha_589GY,St. James VA Clinic,Primary Care CBOC,38.01044371,-91.62389999,St. James,MO
+vha_589JA,Sedalia VA Clinic,Multi-Specialty CBOC,38.70448006,-93.27350985,Sedalia,MO
+vha_589JB,Excelsior Springs VA Clinic,Primary Care CBOC,39.33212667,-94.26853939,Excelsior Springs,MO
+vha_589JD,Marshfield VA Clinic,Multi-Specialty CBOC,37.34455999,-92.92703348,Marshfield,MO
+vha_589JE,Platte City VA Clinic,Primary Care CBOC,39.34882756,-94.76195446,Platte City,MO
+vha_589JF,Honor VA Clinic,Multi-Specialty CBOC,39.0459078,-94.4522376,Kansas City,MO
+vha_589JG,Lenexa VA Clinic,Multi-Specialty CBOC,38.9218135,-94.76389569,Lenexa,KS
+vha_589JH,Junction City VA Clinic,Primary Care CBOC,39.01741552,-96.863364,Junction City,KS
+vha_589QH,Buttonwood Drive VA Clinic,Primary Care CBOC,38.9131542,-92.33143831,Columbia,MO
+vha_590,Hampton VA Medical Center,VA Medical Center (VAMC),37.014858,-76.3330005,Hampton,VA
+vha_590GB,Virginia Beach VA Clinic,Primary Care CBOC,36.84603339,-76.16518296,Virginia Beach,VA
+vha_590GC,Albemarle VA Clinic,Primary Care CBOC,36.29857548,-76.2612105,Elizabeth City,NC
+vha_590GD,Chesapeake VA Clinic,Multi-Specialty CBOC,36.787266,-76.2558705,Chesapeake,VA
+vha_590GE,Portsmouth VA Clinic,Primary Care CBOC,36.834111,-76.29822,Portsmouth,VA
+vha_590GF,North Battlefield VA Clinic,Multi-Specialty CBOC,36.7490192,-76.24848054,Chesapeake,VA
+vha_590GG,Western Branch VA Clinic,Multi-Specialty CBOC,36.82670976,-76.41904456,Chesapeake,VA
+vha_590QD,Langley VA Clinic,Primary Care CBOC,37.07044186,-76.36035794,Hampton,VA
+vha_593,North Las Vegas VA Medical Center,VA Medical Center (VAMC),36.285084,-115.094142,North Las Vegas,NV
+vha_593GC,Pahrump VA Clinic,Primary Care CBOC,36.21569016,-116.02340188,Pahrump,NV
+vha_593GD,Northwest Las Vegas VA Clinic,Multi-Specialty CBOC,36.23047662,-115.22406599,Las Vegas,NV
+vha_593GE,Southeast Las Vegas VA Clinic,Multi-Specialty CBOC,36.019296,-114.957234,Henderson,NV
+vha_593GF,Southwest Las Vegas VA Clinic,Multi-Specialty CBOC,36.05659907,-115.26107313,Las Vegas,NV
+vha_593GG,Northeast Las Vegas VA Clinic,Primary Care CBOC,36.157815,-115.0765155,Las Vegas,NV
+vha_593GH,Master Chief Petty Officer Jesse Dean VA Clinic,Primary Care CBOC,35.131626,-114.626979,Laughlin,NV
+vha_595,Lebanon VA Medical Center,VA Medical Center (VAMC),40.31520108,-76.40870992,Lebanon,PA
+vha_595GA,Cumberland County VA Clinic,Multi-Specialty CBOC,40.20036988,-76.96843365,Mechanicsburg,PA
+vha_595GC,Lancaster County VA Clinic,Multi-Specialty CBOC,39.987234,-76.2748335,Willow Street,PA
+vha_595GD,Berks County VA Clinic,Primary Care CBOC,40.35777043,-75.98825523,Wyomissing,PA
+vha_595GE,York VA Clinic,Multi-Specialty CBOC,39.972591,-76.6829655,York,PA
+vha_595GF,Schuylkill County VA Clinic,Primary Care CBOC,40.68358441,-76.21060195,Pottsville,PA
+vha_596,Franklin R. Sousley Campus,VA Medical Center (VAMC),38.071692,-84.5414505,Lexington,KY
+vha_596A4,Troy Bowling Campus,VA Medical Center (VAMC),38.029293,-84.506679,Lexington,KY
+vha_596GA,Somerset VA Clinic,Multi-Specialty CBOC,37.08318756,-84.62951976,Somerset,KY
+vha_596GB,Morehead VA Clinic,Multi-Specialty CBOC,38.18652821,-83.48046831,Morehead,KY
+vha_596GC,Hazard VA Clinic,Primary Care CBOC,37.29744146,-83.20177583,Hazard,KY
+vha_596GD,Berea VA Clinic,Multi-Specialty CBOC,37.597437,-84.32304421,Berea,KY
+vha_598,John L. McClellan Memorial Veterans' Hospital,VA Medical Center (VAMC),34.746363,-92.3204925,Little Rock,AR
+vha_598A0,Eugene J. Towbin Healthcare Center,VA Medical Center (VAMC),34.776045,-92.2962195,North Little Rock,AR
+vha_598GA,Mountain Home VA Clinic,Primary Care CBOC,36.349092,-92.376378,Mountain Home,AR
+vha_598GB,El Dorado VA Clinic,Primary Care CBOC,33.22901348,-92.66574128,El Dorado,AR
+vha_598GC,Hot Springs VA Clinic,Multi-Specialty CBOC,34.48930421,-93.03901311,Hot Springs,AR
+vha_598GD,Mena VA Clinic,Primary Care CBOC,34.57857934,-94.2226511,Mena,AR
+vha_598GE,Pine Bluff VA Clinic,Primary Care CBOC,34.21297924,-91.97188922,Pine Bluff,AR
+vha_598GF,Searcy VA Clinic,Primary Care CBOC,35.23781996,-91.7345563,Searcy,AR
+vha_598GG,Conway VA Clinic,Multi-Specialty CBOC,35.068248,-92.405574,Conway,AR
+vha_598GH,Russellville VA Clinic,Primary Care CBOC,35.28477752,-93.16591034,Russellville,AR
+vha_600,Tibor Rubin VA Medical Center,VA Medical Center (VAMC),33.77536793,-118.11995371,Long Beach,CA
+vha_600GA,Placentia VA Clinic,Multi-Specialty CBOC,33.86228513,-117.88237063,Placentia,CA
+vha_600GB,Santa Ana VA Clinic,Multi-Specialty CBOC,33.71475358,-117.84971128,Santa Ana,CA
+vha_600GC,Cabrillo VA Clinic,Primary Care CBOC,33.79221374,-118.22216091,Long Beach,CA
+vha_600GD,Santa Fe Springs VA Clinic,Primary Care CBOC,33.942348,-118.08179253,Santa Fe Springs,CA
+vha_600GE,Laguna Hills VA Clinic,Primary Care CBOC,33.61822202,-117.73147997,Laguna Hills,CA
+vha_600GF,Gardena VA Clinic,Primary Care CBOC,33.85834559,-118.29651619,Gardena,CA
+vha_603,Robley Rex Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),38.270628,-85.6973205,Louisville,KY
+vha_603GA,Fort Knox VA Clinic,Multi-Specialty CBOC,37.9020354,-85.93615572,Fort Knox,KY
+vha_603GB,New Albany VA Clinic,Multi-Specialty CBOC,38.36601718,-85.80453666,New Albany,IN
+vha_603GC,Greenwood VA Clinic,Multi-Specialty CBOC,38.14193815,-85.84035268,Louisville,KY
+vha_603GD,Stonybrook VA Clinic,Multi-Specialty CBOC,38.21159599,-85.58692888,Louisville,KY
+vha_603GE,Newburg VA Clinic,Primary Care CBOC,38.19525149,-85.67910065,Louisville,KY
+vha_603GF,Grayson County VA Clinic,Primary Care CBOC,37.49556537,-86.23391119,Clarkson,KY
+vha_603GG,Scott County VA Clinic,Primary Care CBOC,38.7059305,-85.7887862,Scottsburg,IN
+vha_603GH,Carrollton VA Clinic,Primary Care CBOC,38.6636339,-85.14099213,Carrollton,KY
+vha_605,Jerry L. Pettis Memorial Veterans' Hospital,VA Medical Center (VAMC),34.0501827,-117.2523432,Loma Linda,CA
+vha_605BZ,Loma Linda VA Clinic,Multi-Specialty CBOC,34.061049,-117.235278,Redlands,CA
+vha_605GA,Victorville VA Clinic,Multi-Specialty CBOC,34.51587637,-117.3136475,Victorville,CA
+vha_605GB,Murrieta VA Clinic,Multi-Specialty CBOC,33.55658285,-117.19967885,Murrieta,CA
+vha_605GC,Sy Kaplan VA Clinic,Multi-Specialty CBOC,33.805836,-116.3915415,Palm Desert,CA
+vha_605GD,Corona VA Clinic,Primary Care CBOC,33.88335819,-117.5228955,Corona,CA
+vha_605GE,Rancho Cucamonga VA Clinic,Primary Care CBOC,34.105158,-117.539505,Rancho Cucamonga,CA
+vha_605GF,North Loma Linda VA Clinic,Primary Care CBOC,34.06501057,-117.24020721,Redlands,CA
+vha_605GG,Hemet VA Clinic,Primary Care CBOC,33.74940948,-116.9648415,Hemet,CA
+vha_607,William S. Middleton Memorial Veterans' Hospital,VA Medical Center (VAMC),43.07514468,-89.43107348,Madison,WI
+vha_607GC,Janesville VA Clinic,Primary Care CBOC,42.705504,-89.0089695,Janesville,WI
+vha_607GG,Madison West VA Clinic,Primary Care CBOC,43.05950311,-89.46797923,Madison,WI
+vha_607GH,Madison East VA Clinic,Primary Care CBOC,43.1474417,-89.29904456,Madison,WI
+vha_607HA,Rockford VA Clinic,Multi-Specialty CBOC,42.278472,-88.998543,Rockford,IL
+vha_608,Manchester VA Medical Center,VA Medical Center (VAMC),43.01139338,-71.44003365,Manchester,NH
+vha_608GA,Portsmouth VA Clinic,Primary Care CBOC,43.0896476,-70.81805746,Portsmouth,NH
+vha_608GC,Somersworth VA Clinic,Multi-Specialty CBOC,43.24323403,-70.89841431,Somersworth,NH
+vha_608HA,Tilton VA Clinic,Primary Care CBOC,43.4471986,-71.62006877,Tilton,NH
+vha_610,Marion VA Medical Center,VA Medical Center (VAMC),40.52367955,-85.63720253,Marion,IN
+vha_610A4,Fort Wayne VA Medical Center,VA Medical Center (VAMC),41.091111,-85.108131,Fort Wayne,IN
+vha_610BY,Jackie Walorski VA Clinic,Multi-Specialty CBOC,41.70693065,-86.16584482,Mishawaka,IN
+vha_610GB,Muncie VA Clinic,Primary Care CBOC,40.22004801,-85.44272062,Muncie,IN
+vha_610GD,Hoosier VA Clinic,Primary Care CBOC,40.66613634,-86.1365702,Peru,IN
+vha_612A4,Sacramento VA Medical Center,VA Medical Center (VAMC),38.572461,-121.296501,Mather,CA
+vha_612B4,Redding VA Clinic,Multi-Specialty CBOC,40.50702956,-122.31256572,Redding,CA
+vha_612GD,Fairfield VA Clinic,Multi-Specialty CBOC,38.26758502,-121.96510932,Travis AFB,CA
+vha_612GE,Mare Island VA Clinic,Primary Care CBOC,38.11418311,-122.28685535,Mare Island,CA
+vha_612GF,Martinez VA Medical Center,VA Medical Center (VAMC),37.99523917,-122.11528524,Martinez,CA
+vha_612GG,Chico VA Clinic,Multi-Specialty CBOC,39.731985,-121.7879595,Chico,CA
+vha_612GH,McClellan VA Clinic,Multi-Specialty CBOC,38.664378,-121.3864605,McClellan Park,CA
+vha_612GI,Yuba City VA Clinic,Multi-Specialty CBOC,39.13108223,-121.61385793,Yuba City,CA
+vha_612GJ,Yreka VA Clinic,Primary Care CBOC,41.71600544,-122.63866086,Yreka,CA
+vha_612GK,Louis A. Conter VA Clinic,Primary Care CBOC,38.94154267,-121.09888733,Auburn,CA
+vha_612GL,Sonora VA Clinic,Primary Care CBOC,37.97506316,-120.34499674,Sonora,CA
+vha_612GM,Modesto VA Clinic,Primary Care CBOC,37.66061082,-120.95755168,Modesto,CA
+vha_612QE,Richard A. Pittman VA Clinic,Multi-Specialty CBOC,37.8917697,-121.28461293,French Camp,CA
+vha_613,Martinsburg VA Medical Center,VA Medical Center (VAMC),39.41725696,-77.9109752,Martinsburg,WV
+vha_613GA,Cumberland VA Clinic,Multi-Specialty CBOC,39.65361032,-78.75863175,Cumberland,MD
+vha_613GB,Hagerstown VA Clinic,Primary Care CBOC,39.636258,-77.69658564,Hagerstown,MD
+vha_613GC,Winchester VA Clinic,Multi-Specialty CBOC,39.13044942,-78.20228818,Winchester,VA
+vha_613GE,Petersburg VA Clinic,Primary Care CBOC,38.9947897,-79.11802422,Petersburg,WV
+vha_613GF,Harrisonburg VA Clinic,Primary Care CBOC,38.43262732,-78.90175929,Harrisonburg,VA
+vha_613GG,Fort Detrick VA Clinic,Multi-Specialty CBOC,39.43774202,-77.4223681,Frederick,MD
+vha_614,"Lt. Col. Luke Weathers, Jr. VA Medical Center",VA Medical Center (VAMC),35.1429243,-90.02757125,Memphis,TN
+vha_614GA,Tupelo VA Clinic,Multi-Specialty CBOC,34.29993388,-88.70278105,Tupelo,MS
+vha_614GB,Jonesboro VA Clinic,Multi-Specialty CBOC,35.819379,-90.683217,Jonesboro,AR
+vha_614GC,Holly Springs VA Clinic,Primary Care CBOC,34.75043518,-89.45589284,Holly Springs,MS
+vha_614GD,Savannah VA Clinic,Primary Care CBOC,35.22158111,-88.2259169,Savannah,TN
+vha_614GE,Covington VA Clinic,Primary Care CBOC,35.220195,-89.911728,Memphis,TN
+vha_614GF,Nonconnah Boulevard VA Clinic,Multi-Specialty CBOC,35.07156424,-90.00588909,Memphis,TN
+vha_614GG,Jackson VA Clinic,Multi-Specialty CBOC,35.65321052,-88.8348915,Jackson,TN
+vha_614GI,Dyersburg VA Clinic,Primary Care CBOC,36.06049857,-89.39784674,Dyersburg,TN
+vha_614GN,Helena VA Clinic,Primary Care CBOC,34.55491425,-90.65248629,West Helena,AR
+vha_614GP,Millington VA Clinic,Multi-Specialty CBOC,35.36343549,-89.89893885,Millington,TN
+vha_618,Minneapolis VA Medical Center,VA Medical Center (VAMC),44.90196204,-93.2043285,Minneapolis,MN
+vha_618BY,Twin Ports VA Clinic,Multi-Specialty CBOC,46.69725873,-92.10404467,Superior,WI
+vha_618GB,Hibbing VA Clinic,Primary Care CBOC,47.39823,-92.9561355,Hibbing,MN
+vha_618GD,Maplewood VA Clinic,Multi-Specialty CBOC,45.03334154,-93.03049437,Maplewood,MN
+vha_618GE,Chippewa Valley VA Clinic,Primary Care CBOC,44.92521165,-91.38206385,Chippewa Falls,WI
+vha_618GG,Rochester VA Clinic,Multi-Specialty CBOC,43.97001459,-92.463816,Rochester,MN
+vha_618GI,Northwest Metro VA Clinic,Multi-Specialty CBOC,45.23140596,-93.45867912,Ramsey,MN
+vha_618GJ,Shakopee VA Clinic,Primary Care CBOC,44.77211718,-93.53733024,Shakopee,MN
+vha_618GK,Albert Lea VA Clinic,Primary Care CBOC,43.65461945,-93.3404926,Albert Lea,MN
+vha_618GL,Minneapolis VA Clinic,Primary Care CBOC,44.973405,-93.279699,Minneapolis,MN
+vha_618GM,Rice Lake VA Clinic,Primary Care CBOC,45.47283973,-91.74261507,Rice Lake,WI
+vha_618GN,Lyle C. Pearson Community Based Outpatient Clinic,Primary Care CBOC,44.169039,-93.9716775,Mankato,MN
+vha_619,Central Alabama VA Medical Center-Montgomery,VA Medical Center (VAMC),32.377302,-86.244399,Montgomery,AL
+vha_619A4,Central Alabama VA Medical Center-Tuskegee,VA Medical Center (VAMC),32.43707785,-85.70841105,Tuskegee,AL
+vha_619GA,Robert S. Poydasheff VA Clinic,Multi-Specialty CBOC,32.54490043,-84.99566985,Columbus,GA
+vha_619GD,Wiregrass VA Clinic,Multi-Specialty CBOC,31.32450422,-85.72606491,Fort Rucker,AL
+vha_619GE,Monroe County VA Clinic,Primary Care CBOC,31.50128745,-87.32887378,Monroeville,AL
+vha_619GF,Central Alabama Montgomery VA Clinic,Multi-Specialty CBOC,32.35727391,-86.12855946,Montgomery,AL
+vha_619GG,Columbus Downtown VA Clinic,Primary Care CBOC,32.48335296,-84.97921525,Columbus,GA
+vha_619QA,Dothan 2 VA Clinic,Primary Care CBOC,31.25292104,-85.41563545,Dothan,AL
+vha_619QB,Fort Benning VA Clinic,Primary Care CBOC,32.34249785,-84.83875772,Fort Benning,GA
+vha_620,Franklin Delano Roosevelt Hospital,VA Medical Center (VAMC),41.24466,-73.926261,Montrose,NY
+vha_620A4,Castle Point VA Medical Center,VA Medical Center (VAMC),41.54039811,-73.96220178,Wappingers Falls,NY
+vha_620GA,New City VA Clinic,Multi-Specialty CBOC,41.16760326,-73.98807545,New City,NY
+vha_620GB,Carmel VA Clinic,Primary Care CBOC,41.41485676,-73.67012263,Carmel,NY
+vha_620GD,Goshen VA Clinic,Primary Care CBOC,41.395113,-74.339802,Goshen,NY
+vha_620GE,Port Jervis VA Clinic,Primary Care CBOC,41.376708,-74.693691,Port Jervis,NY
+vha_620GG,Poughkeepsie VA Clinic,Primary Care CBOC,41.679639,-73.8547605,Poughkeepsie,NY
+vha_621,James H. Quillen Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),36.311193,-82.3730805,Mountain Home,TN
+vha_621BY,William C. Tallent Department of Veterans Affairs Outpatient Clinic,Multi-Specialty CBOC,35.92320364,-84.0474741,Knoxville,TN
+vha_621GC,Norton VA Clinic,Primary Care CBOC,36.93960968,-82.60359804,Norton,VA
+vha_621GG,Morristown VA Clinic,Primary Care CBOC,36.21665392,-83.28229235,Morristown,TN
+vha_621GI,Dannie A. Carr Veterans Outpatient Clinic,Primary Care CBOC,35.8526454,-83.54172446,Sevierville,TN
+vha_621GJ,Bristol VA Clinic,Primary Care CBOC,36.633519,-82.1263905,Bristol,VA
+vha_623,Jack C. Montgomery Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),35.76489696,-95.41360924,Muskogee,OK
+vha_623A4,James Mountain Inhofe VA Medical Center,VA Medical Center (VAMC),36.1494506,-95.9988983,Tulsa,OK
+vha_623BY,Ernest Childers Department of Veterans Affairs Outpatient Clinic,Multi-Specialty CBOC,36.033813,-95.86845454,Tulsa,OK
+vha_623GA,McAlester VA Clinic,Primary Care CBOC,34.93601672,-95.75031767,McAlester,OK
+vha_623GD,Claremore VA Clinic,Primary Care CBOC,36.33756923,-95.59891678,Claremore,OK
+vha_623QD,Bartlesville VA Clinic,Multi-Specialty CBOC,36.748773,-95.945283,Bartlesville,OK
+vha_626,Nashville VA Medical Center,VA Medical Center (VAMC),36.14058,-86.8039155,Nashville,TN
+vha_626A4,Alvin C. York Veterans' Administration Medical Center,VA Medical Center (VAMC),35.91443735,-86.38251839,Murfreesboro,TN
+vha_626GA,Dover VA Clinic,Primary Care CBOC,36.48071838,-87.88593251,Dover,TN
+vha_626GC,Bowling Green VA Clinic,Primary Care CBOC,36.990471,-86.428268,Bowling Green,KY
+vha_626GE,Clarksville VA Clinic,Multi-Specialty CBOC,36.57358941,-87.28685764,Clarksville,TN
+vha_626GF,Chattanooga VA Clinic,Multi-Specialty CBOC,35.05086718,-85.17622969,Chattanooga,TN
+vha_626GH,Cookeville VA Clinic,Primary Care CBOC,36.14406156,-85.52398279,Cookeville,TN
+vha_626GJ,Hopkinsville VA Clinic,Primary Care CBOC,36.83364345,-87.47373646,Hopkinsville,KY
+vha_626GK,McMinnville VA Clinic,Primary Care CBOC,35.69557208,-85.74711749,McMinnville,TN
+vha_626GL,Roane County VA Clinic,Primary Care CBOC,35.89343606,-84.62241699,Harriman,TN
+vha_626GM,Columbia VA Clinic,Primary Care CBOC,35.5961789,-87.05642505,Columbia,TN
+vha_626GN,Athens VA Clinic,Primary Care CBOC,35.44942388,-84.61678538,Athens,TN
+vha_626GO,International Plaza VA Clinic,Multi-Specialty CBOC,36.1272915,-86.69560081,Nashville,TN
+vha_626GP,Gallatin VA Clinic,Primary Care CBOC,36.38727893,-86.43302806,Gallatin,TN
+vha_626GQ,Fort Campbell VA Clinic,Primary Care CBOC,36.6375768,-87.44696082,Fort Campbell,KY
+vha_626GR,Charlotte Avenue 3 VA Clinic,Primary Care CBOC,36.1572518,-86.80290077,Nashville,TN
+vha_626GS,Montgomery County VA Clinic,Primary Care CBOC,36.58014095,-87.27097986,Clarksville,TN
+vha_626GT,Charlotte Avenue 2 VA Clinic,Primary Care CBOC,36.1572518,-86.80290077,Nashville,TN
+vha_626QB,Charlotte Avenue VA Clinic,Multi-Specialty CBOC,36.15687,-86.8028085,Nashville,TN
+vha_629,New Orleans VA Medical Center,VA Medical Center (VAMC),29.96344462,-90.08445391,New Orleans,LA
+vha_629BY,Baton Rouge VA Clinic,Multi-Specialty CBOC,30.403908,-91.1006775,Baton Rouge,LA
+vha_629GA,Houma VA Clinic,Primary Care CBOC,29.62335416,-90.74740039,Houma,LA
+vha_629GB,Hammond VA Clinic,Multi-Specialty CBOC,30.48892917,-90.4827027,Hammond,LA
+vha_629GC,Slidell VA Clinic,Multi-Specialty CBOC,30.30960206,-89.77598186,Slidell,LA
+vha_629GD,St. John VA Clinic,Primary Care CBOC,30.0768985,-90.57120869,Reserve,LA
+vha_629GE,Franklin VA Clinic,Primary Care CBOC,29.80599743,-91.50633933,Franklin,LA
+vha_629GF,Bogalusa VA Clinic,Primary Care CBOC,30.79157652,-89.8675205,Bogalusa,LA
+vha_630,Margaret Cochran Corbin VA Campus,VA Medical Center (VAMC),40.73641531,-73.97736495,New York,NY
+vha_630A4,Brooklyn VA Medical Center,VA Medical Center (VAMC),40.60904143,-74.02363121,Brooklyn,NY
+vha_630A5,St. Albans VA Medical Center,VA Medical Center (VAMC),40.69244516,-73.76812489,Queens,NY
+vha_630GB,Staten Island Community VA Clinic,Multi-Specialty CBOC,40.61088831,-74.17680194,Staten Island,NY
+vha_631,Edward P. Boland Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),42.3495,-72.682407,Leeds,MA
+vha_631BY,Springfield VA Clinic,Multi-Specialty CBOC,42.11021717,-72.59988122,Springfield,MA
+vha_631GC,Pittsfield VA Clinic,Primary Care CBOC,42.452118,-73.2553965,Pittsfield,MA
+vha_631GD,Greenfield VA Clinic,Primary Care CBOC,42.57570167,-72.62435941,Greenfield,MA
+vha_631GE,Worcester VA Clinic,Multi-Specialty CBOC,42.274647,-71.760798,Worcester,MA
+vha_631GF,Fitchburg VA Clinic,Primary Care CBOC,42.586272,-71.804394,Fitchburg,MA
+vha_632,Northport VA Medical Center,VA Medical Center (VAMC),40.898853,-73.313775,Northport,NY
+vha_632GA,East Meadow VA Clinic,Multi-Specialty CBOC,40.726413,-73.5533415,East Meadow,NY
+vha_632HA,Valley Stream VA Clinic,Primary Care CBOC,40.66452,-73.7082,Valley Stream,NY
+vha_632HB,Riverhead VA Clinic,Multi-Specialty CBOC,40.91366751,-72.66944301,Riverhead,NY
+vha_632HC,Bay Shore VA Clinic,Primary Care CBOC,40.72363877,-73.2445858,Bay Shore,NY
+vha_632HD,Patchogue VA Clinic,Multi-Specialty CBOC,40.76830678,-72.99637401,Patchogue,NY
+vha_635,Oklahoma City VA Medical Center,VA Medical Center (VAMC),35.4824555,-97.49643169,Oklahoma City,OK
+vha_635GA,Lawton VA Clinic,Multi-Specialty CBOC,34.65324684,-98.41661837,Fort Sill,OK
+vha_635GB,Wichita Falls VA Clinic,Multi-Specialty CBOC,33.949107,-98.527059,Wichita Falls,TX
+vha_635GD,Ada VA Clinic,Primary Care CBOC,34.781589,-96.629055,Ada,OK
+vha_635GE,Stillwater VA Clinic,Primary Care CBOC,36.1263543,-97.0515168,Stillwater,OK
+vha_635GF,Altus VA Clinic,Primary Care CBOC,34.65487276,-99.33397551,Altus,OK
+vha_635GG,Enid VA Clinic,Primary Care CBOC,36.3906625,-97.864389,Enid,OK
+vha_635GI,Norman VA Clinic,Multi-Specialty CBOC,35.23122,-97.4813985,Norman,OK
+vha_635GJ,Yukon VA Clinic,Multi-Specialty CBOC,35.482561,-97.7681752,Yukon,OK
+vha_635GK,Shawnee VA Clinic,Primary Care CBOC,35.3673,-96.92983946,Shawnee,OK
+vha_635GL,North Oklahoma City VA Clinic,Multi-Specialty CBOC,35.617302,-97.57314,Oklahoma City,OK
+vha_635GM,North Portland VA Clinic,Multi-Specialty CBOC,35.52831868,-97.58185374,Oklahoma City,OK
+vha_635HB,Ardmore VA Clinic,Primary Care CBOC,34.18757726,-97.14478126,Ardmore,OK
+vha_635QB,South Oklahoma City VA Clinic,Multi-Specialty CBOC,35.38760271,-97.41265753,Oklahoma City,OK
+vha_635QE,Tinker VA Clinic,Primary Care CBOC,35.41976606,-97.40477846,Tinker AFB,OK
+vha_636,Omaha VA Medical Center,VA Medical Center (VAMC),41.24512648,-95.97525954,Omaha,NE
+vha_636A4,Grand Island VA Medical Center,VA Medical Center (VAMC),40.94238566,-98.3588131,Grand Island,NE
+vha_636A5,Lincoln VA Clinic,Multi-Specialty CBOC,40.80963019,-96.62292468,Lincoln,NE
+vha_636A6,Des Moines VA Medical Center,VA Medical Center (VAMC),41.62773592,-93.65878525,Des Moines,IA
+vha_636A8,Iowa City VA Medical Center,VA Medical Center (VAMC),41.66361,-91.548621,Iowa City,IA
+vha_636GA,Norfolk VA Clinic,Multi-Specialty CBOC,42.03348146,-97.45857114,Norfolk,NE
+vha_636GC,Mason City VA Clinic,Multi-Specialty CBOC,43.14710006,-93.24482378,Mason City,IA
+vha_636GD,Marshalltown VA Clinic,Multi-Specialty CBOC,42.01399929,-92.87764076,Marshalltown,IA
+vha_636GF,Quad Cities VA Clinic,Multi-Specialty CBOC,41.539329,-90.618921,Davenport,IA
+vha_636GG,Quincy VA Clinic,Multi-Specialty CBOC,39.93481949,-91.32069169,Quincy,IL
+vha_636GH,Waterloo VA Clinic,Multi-Specialty CBOC,42.50525294,-92.40406041,Waterloo,IA
+vha_636GI,Lane A. Evans VA Community Based Outpatient Clinic,Primary Care CBOC,40.97491565,-90.38752039,Galesburg,IL
+vha_636GJ,Dubuque VA Clinic,Multi-Specialty CBOC,42.49118662,-90.70061618,Dubuque,IA
+vha_636GK,Fort Dodge VA Clinic,Multi-Specialty CBOC,42.5007613,-94.16313811,Fort Dodge,IA
+vha_636GL,Sarpy County VA Clinic,Multi-Specialty CBOC,41.17506527,-96.02745328,Papillion,NE
+vha_636GM,Carroll VA Clinic,Primary Care CBOC,42.05728146,-94.86780025,Carroll,IA
+vha_636GN,Cedar Rapids VA Clinic,Multi-Specialty CBOC,41.951889,-91.719405,Cedar Rapids,IA
+vha_636GP,Shenandoah VA Clinic,Primary Care CBOC,40.74951196,-95.3660553,Shenandoah,IA
+vha_636GR,Knoxville VA Clinic,Multi-Specialty CBOC,41.332536,-93.10947239,Knoxville,IA
+vha_636GS,Ottumwa VA Clinic,Multi-Specialty CBOC,41.01516775,-92.43838222,Ottumwa,IA
+vha_636GT,Sterling VA Clinic,Primary Care CBOC,41.80565054,-89.66201882,Sterling,IL
+vha_636GU,Decorah VA Clinic,Multi-Specialty CBOC,43.329016,-91.783301,Decorah,IA
+vha_636GW,Coralville VA Clinic,Primary Care CBOC,41.684049,-91.5971175,Coralville,IA
+vha_636GY,Burlington VA Clinic,Primary Care CBOC,40.81892358,-91.14141517,Burlington,IA
+vha_636GZ,South Des Moines VA Clinic,Multi-Specialty CBOC,41.52622177,-93.59963835,Des Moines,IA
+vha_636QA,Omaha VA Clinic,Primary Care CBOC,41.23940655,-95.927652,Omaha,NE
+vha_637,Charles George Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),35.58834,-82.4833395,Asheville,NC
+vha_637GA,Franklin VA Clinic,Multi-Specialty CBOC,35.17554779,-83.37473685,Franklin,NC
+vha_637GB,Master Sergeant Jerry K. Crump VA Clinic,Multi-Specialty CBOC,35.33360399,-81.89032815,Forest City,NC
+vha_637GC,Hickory VA Clinic,Multi-Specialty CBOC,35.72674762,-81.28573558,Hickory,NC
+vha_640,Palo Alto VA Medical Center,VA Medical Center (VAMC),37.40132327,-122.13910592,Palo Alto,CA
+vha_640A0,Palo Alto VA Medical Center-Menlo Park,VA Medical Center (VAMC),37.468341,-122.15871,Menlo Park,CA
+vha_640A4,Palo Alto VA Medical Center-Livermore,VA Medical Center (VAMC),37.62508753,-121.75668774,Livermore,CA
+vha_640BY,San Jose VA Clinic,Multi-Specialty CBOC,37.26833126,-121.78593385,San Jose,CA
+vha_640GA,Capitola VA Clinic,Primary Care CBOC,36.970596,-121.9641795,Capitola,CA
+vha_640GC,Fremont VA Clinic,Primary Care CBOC,37.5506205,-121.98167203,Fremont,CA
+vha_640HC,Major General William H. Gourley VA-DoD Outpatient Clinic,Multi-Specialty CBOC,36.66249151,-121.81348234,Marina,CA
+vha_642,Corporal Michael J. Crescenz Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),39.94974848,-75.2012362,Philadelphia,PA
+vha_642GA,Burlington County VA Clinic,Multi-Specialty CBOC,39.91130443,-74.93873645,Marlton,NJ
+vha_642GC,Victor J. Saracini Department of Veterans Affairs Outpatient Clinic,Multi-Specialty CBOC,40.201695,-75.1767255,Horsham,PA
+vha_642GD,Gloucester County VA Clinic,Multi-Specialty CBOC,39.77857943,-75.1006651,Sewell,NJ
+vha_642GF,Camden VA Clinic,Primary Care CBOC,39.94120797,-75.11924315,Camden,NJ
+vha_642GH,West Philadelphia VA Clinic,Primary Care CBOC,39.962187,-75.2462325,Philadelphia,PA
+vha_644,Carl T. Hayden Veterans' Administration Medical Center,VA Medical Center (VAMC),33.497586,-112.0661145,Phoenix,AZ
+vha_644BY,Staff Sergeant Alexander W. Conrad Veterans Affairs Health Care Clinic,Multi-Specialty CBOC,33.293214,-111.754251,Gilbert,AZ
+vha_644GA,Northwest VA Clinic,Multi-Specialty CBOC,33.6486222,-112.36328569,Surprise,AZ
+vha_644GB,Show Low VA Clinic,Primary Care CBOC,34.20207011,-110.02075601,Show Low,AZ
+vha_644GC,Southwest VA Clinic,Multi-Specialty CBOC,33.480396,-112.2585525,Phoenix,AZ
+vha_644GG,Northeast Phoenix VA Clinic,Primary Care CBOC,33.590232,-111.834324,Scottsdale,AZ
+vha_644GI,Phoenix 32nd Street VA Clinic,Multi-Specialty CBOC,33.45342296,-112.01297966999999,Phoenix,AZ
+vha_646,Pittsburgh VA Medical Center-University Drive,VA Medical Center (VAMC),40.44711478,-79.95898403,Pittsburgh,PA
+vha_646A4,H. John Heinz III Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),40.495158,-79.887699,Pittsburgh,PA
+vha_646GA,Belmont County VA Clinic,Multi-Specialty CBOC,40.06922257,-80.8650778,St. Clairsville,OH
+vha_646GB,Westmoreland County VA Clinic,Multi-Specialty CBOC,40.30300659,-79.50999958,Greensburg,PA
+vha_646GC,Beaver County VA Clinic,Multi-Specialty CBOC,40.70193405,-80.28574479,Rochester,PA
+vha_646GD,Washington County VA Clinic,Multi-Specialty CBOC,40.170843,-80.247231,Washington,PA
+vha_646GE,Fayette County VA Clinic,Multi-Specialty CBOC,39.9249541,-79.7268511,Uniontown,PA
+vha_646GF,Henry Parham VA Clinic,Multi-Specialty CBOC,40.42713863,-79.79194709,Monroeville,PA
+vha_648,Portland VA Medical Center,VA Medical Center (VAMC),45.49690116,-122.68331024,Portland,OR
+vha_648A4,Vancouver VA Medical Center,VA Medical Center (VAMC),45.63938186,-122.65538544,Vancouver,WA
+vha_648GA,Robert D. Maxwell Department of Veterans Affairs Clinic,Multi-Specialty CBOC,44.0720333,-121.26477494,Bend,OR
+vha_648GB,Salem VA Clinic,Multi-Specialty CBOC,44.91603,-123.0243885,Salem,OR
+vha_648GE,Fairview VA Clinic,Multi-Specialty CBOC,45.53351337,-122.44201864,Fairview,OR
+vha_648GF,Hillsboro VA Clinic,Multi-Specialty CBOC,45.534465,-122.879619,Hillsboro,OR
+vha_648GG,West Linn VA Clinic,Multi-Specialty CBOC,45.35109548,-122.65617644,West Linn,OR
+vha_648GI,Portland VA Clinic,Primary Care CBOC,45.52023504,-122.6721943,Portland,OR
+vha_649,Bob Stump Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),34.55145201,-112.45167423,Prescott,AZ
+vha_649GA,Kingman VA Clinic,Primary Care CBOC,35.19120832,-114.01631434,Kingman,AZ
+vha_649GB,Flagstaff VA Clinic,Primary Care CBOC,35.18419144,-111.67256059,Flagstaff,AZ
+vha_649GD,Anthem VA Clinic,Primary Care CBOC,33.86367,-112.1434335,Anthem,AZ
+vha_649GE,Cottonwood VA Clinic,Primary Care CBOC,34.73052861,-112.02920092,Cottonwood,AZ
+vha_650,Providence VA Medical Center,VA Medical Center (VAMC),41.831253,-71.431794,Providence,RI
+vha_650GA,New Bedford VA Clinic,Primary Care CBOC,41.636268,-70.9296255,New Bedford,MA
+vha_650GB,Hyannis VA Clinic,Multi-Specialty CBOC,41.6515538,-70.2941667,Hyannis,MA
+vha_650GD,Middletown VA Clinic,Primary Care CBOC,41.53034355,-71.29726332,Middletown,RI
+vha_652,Richmond VA Medical Center,VA Medical Center (VAMC),37.49792643,-77.47035097,Richmond,VA
+vha_652BY,Fredericksburg 3 VA Clinic,Multi-Specialty CBOC,38.24695801,-77.499037,Fredericksburg,VA
+vha_652GB,Fredericksburg 2 VA Clinic,Primary Care CBOC,38.24330497,-77.49640848,Fredericksburg,VA
+vha_652GC,Henrico County VA Clinic,Multi-Specialty CBOC,37.631565,-77.52672,Richmond,VA
+vha_652GE,Charlottesville VA Clinic,Multi-Specialty CBOC,38.02149186,-78.44135591,Charlottesville,VA
+vha_652GF,Emporia VA Clinic,Primary Care CBOC,36.69014119,-77.52807407,Emporia,VA
+vha_652GI,Massaponax VA Clinic,Primary Care CBOC,38.23022706,-77.50267763,Fredericksburg,VA
+vha_653,Roseburg VA Medical Center,VA Medical Center (VAMC),43.22859108,-123.36708767,Roseburg,OR
+vha_653GA,North Bend VA Clinic,Primary Care CBOC,43.404291,-124.2360045,North Bend,OR
+vha_653GB,Brookings VA Clinic,Primary Care CBOC,42.05213263,-124.28829849,Brookings,OR
+vha_654,Ioannis A. Lougaris Veterans' Administration Medical Center,VA Medical Center (VAMC),39.516318,-119.799522,Reno,NV
+vha_654GE,Reno East VA Clinic,Multi-Specialty CBOC,39.51015564,-119.75064083,Reno,NV
+vha_654GF,North Reno VA Clinic,Primary Care CBOC,39.55763568,-119.80018363,Reno,NV
+vha_654QB,Pioneer VA Clinic,Primary Care CBOC,39.51049649,-119.802438,Reno,NV
+vha_655,Aleda E. Lutz Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),43.4436778,-83.96236697,Saginaw,MI
+vha_655GA,Navy Corpsman Steve Andrews Department of Veterans Affairs Health Care Clinic,Multi-Specialty CBOC,44.99157585,-84.67704973,Gaylord,MI
+vha_655GB,Colonel Demas T. Craw VA Clinic,Multi-Specialty CBOC,44.67872029,-85.65621272,Traverse City,MI
+vha_655GC,Oscoda VA Clinic,Primary Care CBOC,44.44755466,-83.34775439,Oscoda,MI
+vha_655GD,Lieutenant Colonel Clement C. Van Wagoner Department of Veterans Affairs Clinic,Primary Care CBOC,45.06106473,-83.43056958,Alpena,MI
+vha_655GE,Clare VA Clinic,Primary Care CBOC,43.81183792,-84.74836008,Clare,MI
+vha_655GF,Bad Axe VA Clinic,Primary Care CBOC,43.80188543,-83.03758908,Bad Axe,MI
+vha_655GG,Duane E. Dewey VA Clinic,Multi-Specialty CBOC,44.27728928,-85.40663387,Cadillac,MI
+vha_655GH,Pfc. Justin T. Paton Department of Veterans Affairs Clinic,Primary Care CBOC,45.39878577,-84.59891816,Indian River,MI
+vha_655GI,Grayling VA Clinic,Primary Care CBOC,44.70947041,-84.70989941,Grayling,MI
+vha_656,St. Cloud VA Medical Center,VA Medical Center (VAMC),45.572589,-94.216221,St. Cloud,MN
+vha_656GA,Brainerd VA Clinic,Multi-Specialty CBOC,46.35940375,-94.22232906,Brainerd,MN
+vha_656GB,Montevideo VA Clinic,Primary Care CBOC,44.953029,-95.71350154,Montevideo,MN
+vha_656GC,Max J. Beilke Department of Veterans Affairs Outpatient Clinic,Primary Care CBOC,45.86480556,-95.37212019,Alexandria,MN
+vha_657,John J. Cochran Veterans Hospital,VA Medical Center (VAMC),38.64258,-90.2315475,St. Louis,MO
+vha_657A0,St. Louis VA Medical Center-Jefferson Barracks,VA Medical Center (VAMC),38.50925313,-90.28941776,St. Louis,MO
+vha_657A4,John J. Pershing Veterans' Administration Medical Center,VA Medical Center (VAMC),36.77159032,-90.41800478,Poplar Bluff,MO
+vha_657A5,Marion VA Medical Center,VA Medical Center (VAMC),37.72970596,-88.95597853,Marion,IL
+vha_657GA,St. Clair County VA Clinic,Primary Care CBOC,38.57348946,-89.92148271,Shiloh,IL
+vha_657GB,St. Louis County VA Clinic,Primary Care CBOC,38.7954,-90.234864,Florissant,MO
+vha_657GD,St. Charles County VA Clinic,Multi-Specialty CBOC,38.78082,-90.5243445,"St. Charles,",MO
+vha_657GF,West Plains VA Clinic,Primary Care CBOC,36.7212295,-91.83073418,West Plains,MO
+vha_657GG,Paragould VA Clinic,Multi-Specialty CBOC,36.03096019,-90.52123752,Paragould,AR
+vha_657GH,Cape Girardeau VA Clinic,Multi-Specialty CBOC,37.29902718,-89.5748715,Cape Girardeau,MO
+vha_657GI,Robert Silvey Department of Veterans Affairs Outpatient Clinic,Primary Care CBOC,37.77317189,-90.44130772,Farmington,MO
+vha_657GK,Mount Vernon VA Clinic,Primary Care CBOC,38.3051913,-88.93824071,Mount Vernon,IL
+vha_657GL,Paducah VA Clinic,Primary Care CBOC,37.06695936,-88.6864051,Paducah,KY
+vha_657GM,Effingham VA Clinic,Primary Care CBOC,39.14207228,-88.55446424,Effingham,IL
+vha_657GP,Owensboro VA Clinic,Primary Care CBOC,37.76157135,-87.07999103,Owensboro,KY
+vha_657GQ,Vincennes VA Clinic,Primary Care CBOC,38.66376488,-87.533207,Vincennes,IN
+vha_657GR,Mayfield VA Clinic,Primary Care CBOC,36.72111133,-88.6265641,Mayfield,KY
+vha_657GS,Franklin County VA Clinic,Primary Care CBOC,38.53980104,-90.99269174,Washington,MO
+vha_657GT,Carbondale VA Clinic,Primary Care CBOC,37.72702147,-89.19637212,Carbondale,IL
+vha_657GU,Harrisburg VA Clinic,Primary Care CBOC,37.72878379,-88.53551592,Harrisburg,IL
+vha_657GV,Sikeston VA Clinic,Primary Care CBOC,36.86859275,-89.58536913,Sikeston,MO
+vha_657GW,Pocahontas VA Clinic,Primary Care CBOC,36.28962745,-90.99445058,Pocahontas,AR
+vha_657GX,Washington Avenue VA Clinic,Primary Care CBOC,38.63576314,-90.2167886,St. Louis,MO
+vha_657GY,Manchester Avenue VA Clinic,Primary Care CBOC,38.62546202,-90.26761166,St. Louis,MO
+vha_657QD,Heartland Street VA Clinic,Primary Care CBOC,37.74312888,-88.99425,Marion,IL
+vha_658,Salem VA Medical Center,VA Medical Center (VAMC),37.274463,-80.019954,Salem,VA
+vha_658GA,Tazewell VA Clinic,Primary Care CBOC,37.12374,-81.4890375,Tazewell,VA
+vha_658GB,Danville VA Clinic,Multi-Specialty CBOC,36.59531261,-79.42199135,Danville,VA
+vha_658GC,Private First Class Desmond T. Doss VA Clinic,Multi-Specialty CBOC,37.402164,-79.1890695,Lynchburg,VA
+vha_658GD,Staunton VA Clinic,Multi-Specialty CBOC,38.13649785,-79.0887227,Staunton,VA
+vha_658GE,Wytheville VA Clinic,Multi-Specialty CBOC,36.95481,-81.077778,Wytheville,VA
+vha_659,W.G. (Bill) Hefner Salisbury Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),35.681733,-80.4938085,Salisbury,NC
+vha_659GA,North Charlotte VA Clinic,Multi-Specialty CBOC,35.284122,-80.731413,Charlotte,NC
+vha_660,George E. Wahlen Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),40.755051,-111.8376495,Salt Lake City,UT
+vha_660GA,Pocatello VA Clinic,Multi-Specialty CBOC,42.86702235,-112.43332863,Pocatello,ID
+vha_660GB,Ogden VA Clinic,Multi-Specialty CBOC,41.191524,-111.9726945,South Ogden,UT
+vha_660GE,Orem VA Clinic,Multi-Specialty CBOC,40.2831658,-111.68891895,Orem,UT
+vha_660GG,St. George VA Clinic,Multi-Specialty CBOC,37.08689493,-113.56383207,St. George,UT
+vha_660GJ,South Jordan VA Clinic,Primary Care CBOC,40.54147632,-112.01256889,South Jordan,UT
+vha_660QA,Idaho Falls VA Clinic,Primary Care CBOC,43.49181117,-111.9991083,Idaho Falls,ID
+vha_662,San Francisco VA Medical Center,VA Medical Center (VAMC),37.781766,-122.50512,San Francisco,CA
+vha_662GA,South Santa Rosa VA Clinic,Multi-Specialty CBOC,38.423664,-122.7510855,Santa Rosa,CA
+vha_662GC,Eureka VA Clinic,Multi-Specialty CBOC,40.78058447,-124.1811495,Eureka,CA
+vha_662GD,Ukiah VA Clinic,Multi-Specialty CBOC,39.14811949,-123.19754373,Ukiah,CA
+vha_662GE,San Bruno VA Clinic,Multi-Specialty CBOC,37.63469178,-122.42578874,San Bruno,CA
+vha_662GF,San Francisco VA Clinic,Primary Care CBOC,37.782549,-122.3971335,San Francisco,CA
+vha_662GG,Clearlake VA Clinic,Multi-Specialty CBOC,38.94984654,-122.62854435,Clearlake,CA
+vha_662GH,Oakland VA Clinic,Multi-Specialty CBOC,37.81192328,-122.27301879,Oakland,CA
+vha_663,Seattle VA Medical Center,VA Medical Center (VAMC),47.562174,-122.310216,Seattle,WA
+vha_663A4,American Lake VA Medical Center,VA Medical Center (VAMC),47.14220758,-122.56452469,Tacoma,WA
+vha_663GB,Silverdale VA Clinic,Multi-Specialty CBOC,47.65410281,-122.68594199,Silverdale,WA
+vha_663GC,Mount Vernon VA Clinic,Multi-Specialty CBOC,48.41879822,-122.32529349,Mount Vernon,WA
+vha_663GI,Olympia VA Clinic,Primary Care CBOC,47.053746,-122.84439302,Olympia,WA
+vha_663GK,Everett VA Clinic,Multi-Specialty CBOC,47.957643,-122.231678,Everett,WA
+vha_663GM,Auburn VA Clinic,Primary Care CBOC,47.2956391,-122.24379695,Auburn,WA
+vha_664,Jennifer Moreno Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),32.875551,-117.2322855,San Diego,CA
+vha_664BY,Kearny Mesa VA Clinic,Multi-Specialty CBOC,32.80974319,-117.13706751,San Diego,CA
+vha_664GB,Oceanside VA Clinic,Multi-Specialty CBOC,33.207399,-117.3108465,Oceanside,CA
+vha_664GC,Chula Vista VA Clinic,Multi-Specialty CBOC,32.63386758,-117.07923508,Chula Vista,CA
+vha_664GD,Escondido VA Clinic,Primary Care CBOC,33.13776779,-117.0514832,Escondido,CA
+vha_666,Sheridan VA Medical Center,VA Medical Center (VAMC),44.82696789,-106.98492156,Sheridan,WY
+vha_666GB,Casper VA Clinic,Multi-Specialty CBOC,42.84315,-106.2358875,Casper,WY
+vha_667,Overton Brooks Veterans' Administration Medical Center,VA Medical Center (VAMC),32.50001146,-93.72284983,Shreveport,LA
+vha_667GA,Texarkana VA Clinic,Multi-Specialty CBOC,33.47483911,-94.07014211,Texarkana,TX
+vha_667GB,Monroe VA Clinic,Multi-Specialty CBOC,32.53050689,-92.09915604,Monroe,LA
+vha_667GC,Longview VA Clinic,Multi-Specialty CBOC,32.512977,-94.711977,Longview,TX
+vha_668,Mann-Grandstaff Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),47.70192635,-117.47562284,Spokane,WA
+vha_668GB,Coeur d 'Alene VA Clinic,Multi-Specialty CBOC,47.69263845,-116.79626796,Coeur d'Alene,ID
+vha_671,Audie L. Murphy Memorial Veterans' Hospital,VA Medical Center (VAMC),29.50841909,-98.58068264,San Antonio,TX
+vha_671A4,Kerrville VA Medical Center,VA Medical Center (VAMC),30.01378285,-99.1166512,Kerrville,TX
+vha_671GB,Victoria VA Clinic,Primary Care CBOC,28.85188969,-97.01907277,Victoria,TX
+vha_671GF,South Bexar County VA Clinic,Primary Care CBOC,29.374119,-98.401914,San Antonio,TX
+vha_671GK,San Antonio VA Clinic,Primary Care CBOC,29.5113085,-98.56763942,San Antonio,TX
+vha_671GO,North Central Federal VA Clinic,Multi-Specialty CBOC,29.60335111,-98.4615295,San Antonio,TX
+vha_671GP,Balcones Heights VA Clinic,Multi-Specialty CBOC,29.48970344,-98.55099856,San Antonio,TX
+vha_671GQ,Shavano Park VA Clinic,Primary Care CBOC,29.57900214,-98.56583951,San Antonio,TX
+vha_671GR,North Bexar VA Clinic,Primary Care CBOC,29.587032,-98.3613645,San Antonio,TX
+vha_671GS,North West San Antonio VA Clinic,Multi-Specialty CBOC,29.44694027,-98.67607389,San Antonio,TX
+vha_671GV,North East Bexar VA Clinic,Primary Care CBOC,29.51640147,-98.419311,San Antonio,TX
+vha_672,San Juan VA Medical Center,VA Medical Center (VAMC),18.39165303,-66.08063961,San Juan,PR
+vha_672B0,Eurípides Rubio Department of Veterans Affairs Outpatient Clinic,Multi-Specialty CBOC,18.02505475,-66.5950011,Ponce,PR
+vha_672BZ,Mayaguez VA Clinic,Multi-Specialty CBOC,18.23560716,-67.15676957,Mayaguez,PR
+vha_672GC,Arecibo VA Clinic,Primary Care CBOC,18.4723206,-66.73983199,Arecibo,PR
+vha_672GD,Ceiba VA Clinic,Primary Care CBOC,18.27328865,-65.64026153,Pueblo Ward,PR
+vha_672GE,Guayama VA Clinic,Primary Care CBOC,17.97088958,-66.12034079,Guayama,PR
+vha_673,James A. Haley Veterans' Hospital,VA Medical Center (VAMC),28.064718,-82.4295825,Tampa,FL
+vha_673BZ,New Port Richey VA Clinic,Multi-Specialty CBOC,28.27148937,-82.67433895,New Port Richey,FL
+vha_673GB,Lakeland VA Clinic,Multi-Specialty CBOC,27.99970969,-81.92212244,Lakeland,FL
+vha_673GC,Brooksville VA Clinic,Multi-Specialty CBOC,28.53374051,-82.48430772,Brooksville,FL
+vha_673GF,Zephyrhills VA Clinic,Multi-Specialty CBOC,28.25183866,-82.19018212,Zephyrhills,FL
+vha_673GG,South Hillsborough VA Clinic,Multi-Specialty CBOC,27.79583262,-82.32884523,Riverview,FL
+vha_673GH,Lecanto VA Clinic,Primary Care CBOC,28.90564659,-82.48042996,Lecanto,FL
+vha_673QJ,Hidden River VA Clinic,Multi-Specialty CBOC,28.07089029,-82.35735766,Tampa,FL
+vha_674,Olin E. Teague Veterans' Center,VA Medical Center (VAMC),31.07901994,-97.34880496,Temple,TX
+vha_674A4,Doris Miller Department of Veterans Affairs Medical Center,VA Medical Center (VAMC),31.511601,-97.164135,Waco,TX
+vha_674BY,Austin VA Clinic,Multi-Specialty CBOC,30.205656,-97.6903515,Austin,TX
+vha_674GB,Brownwood VA Clinic,Primary Care CBOC,31.67874766,-98.99150468,Brownwood,TX
+vha_674GC,Bryan VA Clinic,Primary Care CBOC,30.5828319,-96.28974084,College Station,TX
+vha_674GD,Cedar Park VA Clinic,Primary Care CBOC,30.5310884,-97.81286592,Cedar Park,TX
+vha_674GF,Temple VA Clinic,Primary Care CBOC,31.08680036,-97.39836189,Temple,TX
+vha_674GG,Copperas Cove VA Clinic,Primary Care CBOC,31.11405308,-97.90953412,Copperas Cove,TX
+vha_674GH,Killeen VA Clinic,Primary Care CBOC,31.11405848,-97.72254812,Killeen,TX
+vha_674HB,LaGrange VA Clinic,Primary Care CBOC,29.93610753,-96.87528,LaGrange,TX
+vha_675,Orlando VA Medical Center,VA Medical Center (VAMC),28.36668938,-81.27646415,Orlando,FL
+vha_675GA,Viera VA Clinic,Multi-Specialty CBOC,28.25527705,-80.73810655,Viera,FL
+vha_675GB,Daytona Beach VA Clinic,Multi-Specialty CBOC,29.229696,-81.099936,Daytona Beach,FL
+vha_675GC,Kissimmee VA Clinic,Primary Care CBOC,28.2971397,-81.40560053,Kissimmee,FL
+vha_675GD,Deltona VA Clinic,Multi-Specialty CBOC,28.89575302,-81.27161014,Deltona,FL
+vha_675GE,Tavares VA Clinic,Multi-Specialty CBOC,28.82177702,-81.71294394,Tavares,FL
+vha_675GF,Clermont VA Clinic,Multi-Specialty CBOC,28.52198066,-81.72760659,Clermont,FL
+vha_675GG,Lake Baldwin VA Clinic,VA Medical Center (VAMC),28.57912348,-81.32164141,Orlando,FL
+vha_675QG,Palm Bay VA Clinic,Primary Care CBOC,28.0212942,-80.62218837,Palm Bay,FL
+vha_676,Tomah VA Medical Center,VA Medical Center (VAMC),44.00110847,-90.49391066,Tomah,WI
+vha_676GA,Wausau VA Clinic,Multi-Specialty CBOC,44.897049,-89.610255,Rothschild,WI
+vha_676GC,La Crosse VA Clinic,Multi-Specialty CBOC,43.867818,-91.195578,La Crosse,WI
+vha_676GD,Wisconsin Rapids VA Clinic,Multi-Specialty CBOC,44.3929666,-89.83231176,Wisconsin Rapids,WI
+vha_678,Tucson VA Medical Center,VA Medical Center (VAMC),32.18110796,-110.96825852,Tucson,AZ
+vha_678GA,Sierra Vista VA Clinic,Multi-Specialty CBOC,31.5557658,-110.27747906,Sierra Vista,AZ
+vha_678GB,Yuma VA Clinic,Multi-Specialty CBOC,32.67086995,-114.62446942,Yuma,AZ
+vha_678GC,Casa Grande VA Clinic,Multi-Specialty CBOC,32.88167745,-111.70675032,Casa Grande,AZ
+vha_678GE,Green Valley VA Clinic,Primary Care CBOC,31.85417246,-110.99776143,Green Valley,AZ
+vha_678GF,Northwest Tucson VA Clinic,Multi-Specialty CBOC,32.38085615,-111.04990699,Tucson,AZ
+vha_678GG,Southeast Tucson VA Clinic,Multi-Specialty CBOC,32.117616,-110.772563,Tucson,AZ
+vha_679,Tuscaloosa VA Medical Center,VA Medical Center (VAMC),33.190146,-87.488226,Tuscaloosa,AL
+vha_679GA,Selma VA Clinic,Primary Care CBOC,32.40531246,-87.05692672,Selma,AL
+vha_687,Jonathan M. Wainwright Memorial VA Medical Center,VA Medical Center (VAMC),46.05323845,-118.35545797,Walla Walla,WA
+vha_687GA,Richland VA Clinic,Primary Care CBOC,46.27710017,-119.27528374,Richland,WA
+vha_687GB,Lewiston VA Clinic,Primary Care CBOC,46.39729031,-117.00832927,Lewiston,ID
+vha_687GC,La Grande VA Clinic,Primary Care CBOC,45.3139126,-118.08637105,La Grande,OR
+vha_687HA,Yakima Valley VA Clinic,Primary Care CBOC,46.55667198,-120.49242979,Union Gap,WA
+vha_688,Washington VA Medical Center,VA Medical Center (VAMC),38.929401,-77.0111955,Washington,DC
+vha_688GA,Fort Belvoir VA Clinic,Multi-Specialty CBOC,38.70478797,-77.14006651,Fort Belvoir,VA
+vha_688GB,Southeast Washington VA Clinic,Primary Care CBOC,38.829393,-76.9924845,Washington,DC
+vha_688GD,Charlotte Hall VA Clinic,Multi-Specialty CBOC,38.48311657,-76.77509546,Charlotte Hall,MD
+vha_688GE,Southern Prince George's County VA Clinic,Primary Care CBOC,38.808405,-76.899096,Camp Springs,MD
+vha_688GF,Montgomery County VA Clinic,Multi-Specialty CBOC,39.115062,-77.1908805,Gaithersburg,MD
+vha_688GG,Lexington Park VA Clinic,Primary Care CBOC,38.259315,-76.4050095,Lexington Park,MD
+vha_689,West Haven VA Medical Center,VA Medical Center (VAMC),41.28432479,-72.95730126,West Haven,CT
+vha_689A4,Newington VA Clinic,Multi-Specialty CBOC,41.702148,-72.737856,Newington,CT
+vha_689GA,Waterbury VA Clinic,Primary Care CBOC,41.55361819,-73.03735278,Waterbury,CT
+vha_689GB,Stamford VA Clinic,Primary Care CBOC,41.061978,-73.5415515,Stamford,CT
+vha_689GC,Willimantic VA Clinic,Primary Care CBOC,41.71521922,-72.22893143,Willimantic,CT
+vha_689GD,Winsted VA Clinic,Primary Care CBOC,41.93038034,-73.0757359,Winsted,CT
+vha_689GE,Danbury VA Clinic,Primary Care CBOC,41.40889422,-73.43626847,Danbury,CT
+vha_689HC,John J. McGuirk Department of Veterans Affairs Outpatient Clinic,Multi-Specialty CBOC,41.34614153,-72.10078377,New London,CT
+vha_689QA,Errera VA Clinic,Primary Care CBOC,41.29676649,-72.95469763,West Haven,CT
+vha_691,West Los Angeles VA Medical Center,VA Medical Center (VAMC),34.05243241,-118.45846334,Los Angeles,CA
+vha_691A4,Sepulveda VA Medical Center,VA Medical Center (VAMC),34.24292261,-118.48325017,Sepulveda,CA
+vha_691GB,Santa Barbara VA Clinic,Primary Care CBOC,34.44240299,-119.77646095,Santa Barbara,CA
+vha_691GD,Bakersfield VA Clinic,Multi-Specialty CBOC,35.37581914,-119.04254203,Bakersfield,CA
+vha_691GE,Los Angeles VA Clinic,Multi-Specialty CBOC,34.05149131,-118.23847927,Los Angeles,CA
+vha_691GF,East Los Angeles VA Clinic,Primary Care CBOC,34.01553574,-118.15522237,Commerce,CA
+vha_691GG,Antelope Valley VA Clinic,Multi-Specialty CBOC,34.69044901,-118.16129504,Lancaster,CA
+vha_691GK,San Luis Obispo VA Clinic,Multi-Specialty CBOC,35.27924306,-120.66041368,San Luis Obispo,CA
+vha_691GL,Santa Maria VA Clinic,Multi-Specialty CBOC,34.95274328,-120.40748487,Santa Maria,CA
+vha_691GP,San Gabriel Valley VA Clinic,Primary Care CBOC,34.15108223,-118.03227023,Arcadia,CA
+vha_691GQ,Captain Rosemary Bryant Mariner Outpatient Clinic,Multi-Specialty CBOC,34.25955593,-119.22007484,Ventura,CA
+vha_692,White City VA Medical Center,VA Medical Center (VAMC),42.43994933,-122.83629732,White City,OR
+vha_692GA,Klamath Falls VA Clinic,Primary Care CBOC,42.2481744,-121.78707109,Klamath Falls,OR
+vha_692GB,Grants Pass VA Clinic,Primary Care CBOC,42.416559,-123.3377055,Grants Pass,OR
+vha_693,Wilkes-Barre VA Medical Center,VA Medical Center (VAMC),41.2480423,-75.83717026,Wilkes-Barre,PA
+vha_693B4,Allentown VA Clinic,Multi-Specialty CBOC,40.58346462,-75.51741865,Allentown,PA
+vha_693GA,Sayre VA Clinic,Primary Care CBOC,41.970825,-76.539528,Sayre,PA
+vha_693GB,Williamsport VA Clinic,Primary Care CBOC,41.25899713,-76.98134837,Williamsport,PA
+vha_695,Clement J. Zablocki Veterans' Administration Medical Center,VA Medical Center (VAMC),43.023168,-87.972183,Milwaukee,WI
+vha_695BY,John H. Bradley Department of Veterans Affairs Outpatient Clinic,Multi-Specialty CBOC,44.28053791,-88.45271151,Appleton,WI
+vha_695GA,Union Grove VA Clinic,Primary Care CBOC,42.693273,-88.0785585,Union Grove,WI
+vha_695GC,Cleveland VA Clinic,Primary Care CBOC,43.92124391,-87.75184718,Cleveland,WI
+vha_695GE,Oconomowoc VA Clinic,Primary Care CBOC,43.107735,-88.49686,Oconomowoc,WI
+vha_740GA,Harlingen VA Clinic-Treasure Hills,Multi-Specialty CBOC,26.17450135,-97.66671805,Harlingen,TX
+vha_740GB,McAllen VA Clinic,Multi-Specialty CBOC,26.20855012,-98.21104232,McAllen,TX
+vha_740GD,Laredo VA Clinic,Multi-Specialty CBOC,27.537273,-99.474993,Laredo,TX
+vha_740QB,Corpus Christi West Point VA Clinic,Multi-Specialty CBOC,27.74976224,-97.45433933,Corpus Christi,TX
+vha_756GA,Las Cruces VA Clinic,Multi-Specialty CBOC,32.35492081,-106.76861815,Las Cruces,NM
+vha_756GB,El Paso Eastside VA Clinic,Multi-Specialty CBOC,31.764168,-106.316703,El Paso,TX
+vha_756GC,El Paso Westside VA Clinic,Primary Care CBOC,31.90279164,-106.57650856,El Paso,TX
+vha_756GD,El Paso Northeast VA Clinic,Primary Care CBOC,31.881411,-106.419186,El Paso,TX
+vha_756QA,El Paso South Central VA Clinic,Primary Care CBOC,31.7753394,-106.42998531,El Paso,TX
+vha_757GA,Zanesville VA Clinic,Multi-Specialty CBOC,39.975381,-82.0098765,Zanesville,OH
+vha_757GB,Grove City VA Clinic,Multi-Specialty CBOC,39.84366105,-83.08458138,Grove City,OH
+vha_757GC,Marion VA Clinic,Primary Care CBOC,40.56792734,-83.115754,Marion,OH
+vha_757GD,Daniel L. Kinnard VA Clinic,Multi-Specialty CBOC,40.04125422,-82.46833752,Newark,OH
+vha_757GE,Delaware VA Clinic,Primary Care CBOC,40.29288229,-83.03786964,Delaware,OH

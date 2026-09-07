@@ -1,0 +1,45 @@
+==============================================================================
+HEADLINE NUMBERS (compare against paper Abstract / Sections 4.1-4.3)
+==============================================================================
+Analysis-set counties:        3,135  (paper: 3,135)
+Analysis-set veterans:        17,938,780  (paper: 17,938,780)
+Isolated counties (>40 mi):   657 (20.96%)  (paper: 657, 20.96%)
+Isolated-county veterans:     558,161 (3.11%)  (paper: 558,161, 3.11%)
+Eligible counties (disability data): 2,947  (paper: 2,947)
+High-need counties:           748  (paper: 748)
+Priority counties:            167  (paper: 167)
+Priority-county veterans:     125,259 (0.70%)  (paper: 125,259, 0.70%)
+
+==============================================================================
+SECTION 4.4: INDEPENDENCE BETWEEN ISOLATION AND HIGH-NEED STATUS
+==============================================================================
+
+Table 1. County-level 2x2 (each county counted once):
+                     High-Need   Not High-Need           Total
+Isolated                   167             482             649
+Not Isolated               581           1,717           2,298
+Total                      748           2,199           2,947
+
+OR=1.024 (95% CI 0.839-1.250) | a=167 b=482 c=581 d=1717
+chi2=0.054  df=1  p=0.8164
+Expected count under independence: 164.7 (observed: 167)
+P(high-need|isolated)=25.73%  P(high-need|not isolated)=25.28%
+
+Table 2. Population-weighted 2x2 (veterans, not counties):
+                     High-Need   Not High-Need           Total
+Isolated               125,259         426,999         552,258
+Not Isolated         1,075,301      15,360,857      16,436,158
+Total                1,200,560      15,787,856      16,988,416
+
+OR=4.191 (95% CI 4.163-4.218) | a=125259 b=426999 c=1075301 d=15360857
+%veterans high-need | isolated: 22.68%
+%veterans high-need | not isolated: 6.54%
+
+Table 3. Quartile-stratified 2x2 (veteran-population quartiles):
+  Q1 (veterans 7-655): OR=0.494 (95% CI 0.361-0.677) | a=105 b=313 c=129 d=190
+  Q2 (veterans 657-1589): OR=0.623 (95% CI 0.427-0.909) | a=48 b=109 c=241 d=341
+  Q3 (veterans 1592-4503): OR=0.663 (95% CI 0.337-1.301) | a=11 b=51 c=165 d=507
+  Q4 (veterans 4504-246072): OR=4.920 (95% CI 1.288-18.797) | a=3 b=9 c=46 d=679
+
+Breslow-Day test: chi2=15.199  df=3  p=0.0017
+Mantel-Haenszel common OR: 0.582
