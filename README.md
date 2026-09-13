@@ -56,16 +56,15 @@ data/
   raw/README.md     exact download instructions and URLs for every source
 ```
 
-## A few things worth knowing before you modify this
+## A few things worth knowing-
 
 - **The veteran population file is a 31-year projection file, not a single
   snapshot.** `ingest.load_veteran_population` filters to the FY2023 row
   before aggregating across age group and sex. Removing that filter will
-  silently inflate every county's veteran count by roughly 31x -- this
-  happened once while writing the paper and is exactly the kind of bug this
+  silently inflate every county's veteran count by roughly 31x- the kind of bug this
   pipeline is written to make loud, not silent (see the raised `ValueError`
   in that function).
-- **Connecticut and Puerto Rico are excluded on purpose**, not a bug: the
+- **Connecticut and Puerto Rico are excluded on purpose**: the
   veteran-population source reports Connecticut using post-2022 Census
   planning regions while the centroid source uses legacy counties, and
   Puerto Rico only as a single aggregate. `join.build_county_veterans_centroids`
@@ -86,10 +85,3 @@ data/
   (individual veterans within a county are not independent sampling units);
   `independence.quartile_stratified_2x2` (Table 3) is the diagnostic that
   distinguishes a genuine effect from a county-size composition artifact.
-  If you extend this analysis, keep these in separate functions -- don't
-  merge them into one "the odds ratio" result.
-
-## Interactive map
-
-A rendered, browsable version of Figure 1 is at:
-https://amaljain10.github.io/Geospatial-Veteran-Healthcare-Access-Analysis/map.html
