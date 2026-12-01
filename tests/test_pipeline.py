@@ -22,7 +22,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from src import classify, config, distance, independence, ingest, join  # noqa: E402
+from src import classify, config, distance, independence, ingest, join, sensitivity  # noqa: E402
 
 
 # ---------------------------------------------------------------------------
@@ -167,3 +167,45 @@ def test_full_pipeline_reproduces_paper_numbers():
 
     quartile_result = independence.quartile_stratified_2x2(eligible)
     assert quartile_result["breslow_day_p"] < 0.01
+
+
+# ---------------------------------------------------------------------------
+# Threshold sensitivity (Section 7.4, Table 6)
+# ---------------------------------------------------------------------------
+
+def test_threshold_grid_matches_classify_rules():
+    df = pd.DataFrame({
+        "dist_to_nearest_mi": [5.0, 25.0, 40.0, 40.01, 55.0, 70.0, 10.0, 35.0],
+        "DisabilityPrev":     [30.0, 40.0, 41.0, 39.0, 31.0, 42.0, 33.0, 29.0],
+        "TotalVeterans":      [100, 200, 300, 400, 500, 600, 700, 800],
+    })
+    grid = sensitivity.threshold_grid(df, distances=(40.0,), percentiles=(0.5,))
+    row = grid.iloc[0]
+    cutoff = df["DisabilityPrev"].quantile(0.5)
+    distant = df["dist_to_nearest_mi"] > 40.0          # 40.0 itself is NOT distant
+    high = df["DisabilityPrev"] >= cutoff
+    assert row.a == int((distant & high).sum())
+    assert row.a + row.b + row.c + row.d == len(df)
+    assert row.dual_criteria_veterans == df.loc[distant & high, "TotalVeterans"].sum()
+
+
+@pytest.mark.skipif(not config.COUNTY_ELIGIBLE_CLASSIFICATION.exists(),
+                    reason="processed data not present")
+def test_threshold_grid_40mi_75th_reproduces_table1():
+    eligible = pd.read_csv(config.COUNTY_ELIGIBLE_CLASSIFICATION)
+    grid = sensitivity.threshold_grid(eligible, distances=(40.0,), percentiles=(0.75,))
+    row = grid.iloc[0]
+    assert (row.a, row.b, row.c, row.d) == (167, 482, 581, 1717)
+    assert round(row.odds_ratio, 2) == 1.02
+
+
+@pytest.mark.skipif(not config.COUNTY_ELIGIBLE_CLASSIFICATION.exists(),
+                    reason="processed data not present")
+def test_age_adjusted_check_reproduces_section_7_3():
+    eligible = pd.read_csv(config.COUNTY_ELIGIBLE_CLASSIFICATION, dtype={"FIPS": str})
+    aa = sensitivity.age_adjusted_check(eligible)
+    assert aa["high_adj_counties"] == 749
+    assert aa["shared_with_crude"] == 677
+    assert aa["dual_criteria_counties"] == 157
+    assert round(aa["dual_criteria_veterans"]) == 127898
+    assert round(aa["odds_ratio"], 2) == 0.92

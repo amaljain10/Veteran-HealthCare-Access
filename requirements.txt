@@ -1,7 +1,11 @@
-pandas>=2.0
-numpy>=1.24
-scipy>=1.10
-statsmodels>=0.14
-matplotlib>=3.7
-requests>=2.31
-pytest>=7.4
+# Pinned to the versions with which the full pipeline (scripts/run_pipeline.py)
+# and test suite (pytest, 13 tests) were run and reproduced every reported value.
+# Python 3.13.18
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+requests==2.34.2
+pytest==9.1.1
+pyproj==3.8.0  # only for scripts/ellipsoid_check.py
