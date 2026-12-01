@@ -18,7 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from src import classify, config, distance, figures, independence, join  # noqa: E402
+from src import classify, config, distance, figures, independence, join, sensitivity  # noqa: E402
 
 logging.basicConfig(
     level=logging.INFO,
@@ -121,10 +121,50 @@ def main():
     emit(f"Mantel-Haenszel common OR: {quartile_result['mantel_haenszel_common_or']:.3f}")
     emit()
 
+    # ---- Section 7.4: threshold sensitivity (Table 6, exploratory) ----
+    emit("=" * 78)
+    emit("SECTION 7.4: THRESHOLD SENSITIVITY OF THE COUNTY-LEVEL ASSOCIATION")
+    emit("=" * 78)
+    grid = sensitivity.threshold_grid(eligible)
+    config.TABLES_DIR.mkdir(parents=True, exist_ok=True)
+    grid.to_csv(config.TABLES_DIR / "table6_threshold_grid.csv", index=False)
+    emit("\nTable 6. County-level odds ratio (95% CI) by distance threshold and percentile:")
+    emit(f"{'Distance':>10}" + "".join(f"{int(p*100):>22}th" for p in sensitivity.GRID_PERCENTILES))
+    for miles, g in grid.groupby("distance_miles", sort=True):
+        cells = "".join(
+            f"{r.odds_ratio:>9.2f} ({r.ci_low:.2f}-{r.ci_high:.2f})"[:24].rjust(24)
+            for r in g.itertuples()
+        )
+        emit(f"{miles:>7.0f} mi{cells}")
+    bands = sensitivity.prevalence_by_distance_band(eligible)
+    bands.to_csv(config.TABLES_DIR / "prevalence_by_distance_band.csv", index=False)
+    emit("\nMean disability prevalence by distance band:")
+    for r in bands.itertuples():
+        emit(f"  {r.distance_band_miles:>14}: {r.mean_prevalence:5.1f}%  (n={r.counties})")
+    rc = sensitivity.continuous_rank_correlation(eligible)
+    emit(f"\nSpearman rho (distance vs prevalence, n={rc['n']}): "
+         f"{rc['spearman_rho']:.3f}  p={rc['p_value']:.2e}")
+    emit()
+
+    # ---- Section 7.3: age-adjusted prevalence check (exploratory) ----
+    emit("=" * 78)
+    emit("SECTION 7.3: AGE-ADJUSTED DISABILITY PREVALENCE CHECK")
+    emit("=" * 78)
+    aa = sensitivity.age_adjusted_check(eligible)
+    emit(f"Age-adjusted 75th percentile: {aa['adj_cutoff']:.1f}%")
+    emit(f"High-prevalence counties (age-adjusted): {aa['high_adj_counties']:,} "
+         f"(shared with crude: {aa['shared_with_crude']:,}; "
+         f"Spearman crude vs adjusted: {aa['spearman_crude_vs_adj']:.2f})")
+    emit(f"Dual-criteria counties (age-adjusted): {aa['dual_criteria_counties']:,} "
+         f"with {aa['dual_criteria_veterans']:,.0f} projected veterans")
+    emit(f"OR={aa['odds_ratio']:.2f} (95% CI {aa['ci_low']:.2f}-{aa['ci_high']:.2f})  "
+         f"p={aa['p_value']:.2f}")
+    emit()
+
     # ---- Figure 1 ----
     logger.info("Rendering Figure 1...")
     fig_path = figures.plot_figure1(county_df, config.FIGURES_DIR / "figure1_county_map.png")
-    emit(f"Figure 1 written to {fig_path}")
+    emit(f"Figure 1 written to {Path(fig_path).relative_to(config.ROOT_DIR)}")
 
     summary_path = config.OUTPUTS_DIR / "results_summary.txt"
     summary_path.write_text("\n".join(lines))
